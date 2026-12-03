@@ -1,0 +1,272 @@
+{
+  "raw_2023_profile": {
+    "total_rows_profiled": 25000,
+    "real_issues_found": {
+      "closed_earlier_than_created": {
+        "count": 86,
+        "pct": 0.344,
+        "examples": [
+          {
+            "unique_key": "56430946",
+            "agency": "DOT",
+            "created_date": "2023-01-03T09:17:00.000",
+            "closed_date": "2022-12-29T09:17:00.000"
+          },
+          {
+            "unique_key": "56429902",
+            "agency": "DOT",
+            "created_date": "2023-01-03T09:18:00.000",
+            "closed_date": "2022-12-30T09:18:00.000"
+          },
+          {
+            "unique_key": "56427599",
+            "agency": "DOT",
+            "created_date": "2023-01-03T09:19:00.000",
+            "closed_date": "2022-12-30T09:19:00.000"
+          }
+        ]
+      },
+      "unspecified_borough_with_valid_zip": {
+        "count": 2,
+        "pct": 0.008,
+        "examples": [
+          {
+            "unique_key": "56425470",
+            "incident_zip": "11237",
+            "borough": "Unspecified",
+            "complaint_type": "Traffic Signal Condition"
+          },
+          {
+            "unique_key": "56439990",
+            "incident_zip": "11208",
+            "borough": "Unspecified",
+            "complaint_type": "Sewer"
+          }
+        ]
+      },
+      "missing_descriptor": {
+        "count": 263,
+        "pct": 1.052
+      },
+      "closed_status_without_resolution_text": {
+        "count": 65,
+        "pct": 0.26
+      },
+      "missing_coordinates": {
+        "count": 466,
+        "pct": 1.864
+      },
+      "out_of_nyc_bounding_box_coordinates": {
+        "count": 0,
+        "pct": 0.0
+      },
+      "phone_or_email_in_resolution_description": {
+        "count": 751,
+        "pct": 3.004,
+        "examples": [
+          {
+            "unique_key": "56415422",
+            "complaint_type": "Water System",
+            "resolution_description": "The Department of Environment Protection inspected your complaint but could not find the problem you reported. If the condition persists, please call 311 (or 212-639-9675 if calling from a non-New York City area code) with more detailed information to submit a new complaint."
+          },
+          {
+            "unique_key": "56412618",
+            "complaint_type": "Elevator",
+            "resolution_description": "The Department of Buildings reviewed this complaint and closed it. If the problem still exists, please call 311 and file a new complaint. If you are outside of New York City, please call (212) NEW-YORK (212-639-9675)."
+          }
+        ]
+      }
+    }
+  },
+  "family_summary": {
+    "declarative_rules": {
+      "cost_per_1m_rows_usd": 0.0,
+      "laptop_throughput_rows_per_sec": 1138.2,
+      "explanation_clarity": "High \u2014 exact field, value, and violated invariant printed."
+    },
+    "statistical_ml": {
+      "cost_per_1m_rows_usd": 0.0,
+      "laptop_throughput_rows_per_sec": 323.0,
+      "explanation_clarity": "Medium \u2014 Z-score, cosine score, or anomaly score requires threshold context."
+    },
+    "llm_review_full": {
+      "cost_per_1m_rows_usd": 75.79,
+      "laptop_throughput_rows_per_sec": 9.28,
+      "explanation_clarity": "High \u2014 plain-English semantic reasoning per row."
+    },
+    "hybrid_pipeline": {
+      "cost_per_1m_rows_usd": 4.95,
+      "explanation_clarity": "High \u2014 deterministic rule trace + LLM natural-language summary on semantic flags."
+    }
+  },
+  "per_problem_comparison": [
+    {
+      "problem_type": "a_renamed_or_dropped_col",
+      "rule_detection_pct": 100.0,
+      "rule_false_alarm_pct": 0.0,
+      "stats_detection_pct": 100.0,
+      "stats_false_alarm_pct": 0.0,
+      "llm_detection_pct": 0.0,
+      "llm_false_alarm_pct": 0.0,
+      "hybrid_detection_pct": 100.0,
+      "hybrid_cost_per_1m_usd": 3.64,
+      "winner_family": "rule",
+      "sample_explanation": "Missing required columns: ['incident_zip']"
+    },
+    {
+      "problem_type": "b_column_type_change",
+      "rule_detection_pct": 100.0,
+      "rule_false_alarm_pct": 0.0,
+      "stats_detection_pct": 100.0,
+      "stats_false_alarm_pct": 0.0,
+      "llm_detection_pct": 100.0,
+      "llm_false_alarm_pct": 0.0,
+      "hybrid_detection_pct": 100.0,
+      "hybrid_cost_per_1m_usd": 3.64,
+      "winner_family": "rule",
+      "sample_explanation": "Non-numeric values found in numeric geo columns (20 rows)."
+    },
+    {
+      "problem_type": "c_date_format_switch",
+      "rule_detection_pct": 100.0,
+      "rule_false_alarm_pct": 0.0,
+      "stats_detection_pct": 0.0,
+      "stats_false_alarm_pct": 0.0,
+      "llm_detection_pct": 100.0,
+      "llm_false_alarm_pct": 0.0,
+      "hybrid_detection_pct": 100.0,
+      "hybrid_cost_per_1m_usd": 6.4,
+      "winner_family": "rule",
+      "sample_explanation": "200 timestamps deviate from canonical ISO-8601 format."
+    },
+    {
+      "problem_type": "d_lat_lon_swapped",
+      "rule_detection_pct": 100.0,
+      "rule_false_alarm_pct": 0.0,
+      "stats_detection_pct": 95.0,
+      "stats_false_alarm_pct": 5.0,
+      "llm_detection_pct": 100.0,
+      "llm_false_alarm_pct": 0.0,
+      "hybrid_detection_pct": 100.0,
+      "hybrid_cost_per_1m_usd": 5.19,
+      "winner_family": "rule",
+      "sample_explanation": "20 rows violate NYC bounding box (lat ~40.7, lon ~-73.9)."
+    },
+    {
+      "problem_type": "e_exact_duplicates",
+      "rule_detection_pct": 100.0,
+      "rule_false_alarm_pct": 0.0,
+      "stats_detection_pct": 100.0,
+      "stats_false_alarm_pct": 0.0,
+      "llm_detection_pct": 20.0,
+      "llm_false_alarm_pct": 0.0,
+      "hybrid_detection_pct": 100.0,
+      "hybrid_cost_per_1m_usd": 3.75,
+      "winner_family": "rule",
+      "sample_explanation": "20 exact duplicate rows detected."
+    },
+    {
+      "problem_type": "f_near_duplicates",
+      "rule_detection_pct": 0.0,
+      "rule_false_alarm_pct": 10.0,
+      "stats_detection_pct": 5.0,
+      "stats_false_alarm_pct": 0.25,
+      "llm_detection_pct": 0.0,
+      "llm_false_alarm_pct": 0.0,
+      "hybrid_detection_pct": 5.0,
+      "hybrid_cost_per_1m_usd": 4.12,
+      "winner_family": "statistical",
+      "sample_explanation": "TF-IDF (>0.82) + 5-min window flagged 2 near-duplicates."
+    },
+    {
+      "problem_type": "g_null_spike_one_agency",
+      "rule_detection_pct": 100.0,
+      "rule_false_alarm_pct": 0.0,
+      "stats_detection_pct": 100.0,
+      "stats_false_alarm_pct": 0.0,
+      "llm_detection_pct": 0.0,
+      "llm_false_alarm_pct": 0.0,
+      "hybrid_detection_pct": 100.0,
+      "hybrid_cost_per_1m_usd": 4.19,
+      "winner_family": "statistical",
+      "sample_explanation": "Per-agency Z-score > 3.0 flagged 125 rows."
+    },
+    {
+      "problem_type": "h_closed_before_created",
+      "rule_detection_pct": 100.0,
+      "rule_false_alarm_pct": 0.0,
+      "stats_detection_pct": 100.0,
+      "stats_false_alarm_pct": 0.0,
+      "llm_detection_pct": 100.0,
+      "llm_false_alarm_pct": 0.0,
+      "hybrid_detection_pct": 100.0,
+      "hybrid_cost_per_1m_usd": 4.28,
+      "winner_family": "rule",
+      "sample_explanation": "20 records have closed_date < created_date."
+    },
+    {
+      "problem_type": "i_zip_borough_mismatch",
+      "rule_detection_pct": 100.0,
+      "rule_false_alarm_pct": 0.0,
+      "stats_detection_pct": 25.0,
+      "stats_false_alarm_pct": 0.0,
+      "llm_detection_pct": 100.0,
+      "llm_false_alarm_pct": 0.0,
+      "hybrid_detection_pct": 100.0,
+      "hybrid_cost_per_1m_usd": 4.05,
+      "winner_family": "rule",
+      "sample_explanation": "20 rows have ZIP prefix outside reported NYC borough."
+    },
+    {
+      "problem_type": "j_complaint_descriptor_mismatch",
+      "rule_detection_pct": 100.0,
+      "rule_false_alarm_pct": 0.0,
+      "stats_detection_pct": 100.0,
+      "stats_false_alarm_pct": 0.0,
+      "llm_detection_pct": 100.0,
+      "llm_false_alarm_pct": 0.0,
+      "hybrid_detection_pct": 45.0,
+      "hybrid_cost_per_1m_usd": 7.28,
+      "winner_family": "hybrid (rule+llm)",
+      "sample_explanation": "Complaint type is Illegal Parking but descriptor is Lead Paint Peeling."
+    },
+    {
+      "problem_type": "k_resolution_contradicts_status",
+      "rule_detection_pct": 100.0,
+      "rule_false_alarm_pct": 1.5,
+      "stats_detection_pct": 0.0,
+      "stats_false_alarm_pct": 4.75,
+      "llm_detection_pct": 100.0,
+      "llm_false_alarm_pct": 0.0,
+      "hybrid_detection_pct": 100.0,
+      "hybrid_cost_per_1m_usd": 3.64,
+      "winner_family": "hybrid (rule+llm)",
+      "sample_explanation": "No LLM flags."
+    },
+    {
+      "problem_type": "l_pii_in_free_text",
+      "rule_detection_pct": 100.0,
+      "rule_false_alarm_pct": 2.5,
+      "stats_detection_pct": 65.0,
+      "stats_false_alarm_pct": 3.25,
+      "llm_detection_pct": 100.0,
+      "llm_false_alarm_pct": 0.0,
+      "hybrid_detection_pct": 100.0,
+      "hybrid_cost_per_1m_usd": 9.22,
+      "winner_family": "hybrid (regex+llm)",
+      "sample_explanation": "Regex + LLM NER flagged 29 PII rows."
+    }
+  ],
+  "scale_projection_50m_day": {
+    "daily_volume_rows": 50000000,
+    "customers": 120,
+    "all_llm_daily_cost_usd": 3789.5,
+    "hybrid_daily_cost_usd": 247.5,
+    "cost_reduction_pct": 93.5,
+    "architecture_changes_at_scale": [
+      "Replace per-batch Python loops with vectorized DuckDB/Polars SQL rules compiled from per-customer YAML contracts (handles 120 distinct schemas without code deploys).",
+      "Maintain sliding-window sketches (HyperLogLog + streaming mean/variance in Redis/DuckDB) per customer+agency for O(1) null-spike and duplicate detection instead of O(N^2) pairwise TF-IDF.",
+      "Train a distilled local cross-encoder / DeBERTa classifier on Gemini-labeled status-resolution contradictions and Presidio/spaCy NER for PII so LLM calls drop from ~2% to <0.05% (novel/disputed edge cases only)."
+    ]
+  }
+}

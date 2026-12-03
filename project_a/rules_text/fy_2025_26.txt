@@ -1,0 +1,23 @@
+OFFICIAL INCOME TAX RULES FOR SALARIED INDIVIDUALS - FY 2025-26 (AY 2026-27)
+Source: Finance Act, 2025 Changes
+
+1. OLD TAX REGIME:
+- Unchanged from FY 2024-25 (Standard Deduction Rs. 50,000; slabs 0-2.5L Nil, 2.5-5L 5%, 5-10L 20%, >10L 30%; Sec 87A rebate up to Rs. 12,500 for Net Taxable Income <= Rs. 5,00,000).
+
+2. NEW TAX REGIME [Section 115BAC(1A) - Revised Slabs]:
+- Standard Deduction: Rs. 75,000.
+- Revised Tax Slabs:
+  - Up to Rs. 4,00,000: Nil
+  - Rs. 4,00,001 to Rs. 8,00,000: 5%
+  - Rs. 8,00,001 to Rs. 12,00,000: 10%
+  - Rs. 12,00,001 to Rs. 16,00,000: 15%
+  - Rs. 16,00,001 to Rs. 20,00,000: 20%
+  - Rs. 20,00,001 to Rs. 24,00,000: 25%
+  - Above Rs. 24,00,000: 30%
+
+3. REBATE UNDER SECTION 87A & MARGINAL RELIEF (NEW REGIME):
+- If Net Taxable Income <= Rs. 12,00,000, 100% of income tax up to Rs. 60,000 is rebated (zero tax up to Rs. 12,00,000 taxable income / Rs. 12,75,000 gross salary).
+- Marginal Relief under Section 87A: If Net Taxable Income exceeds Rs. 12,00,000, the tax payable (before cess) shall not exceed (Net Taxable Income - Rs. 12,00,000).
+
+4. SURCHARGE & CESS:
+- Unchanged from FY 2024-25 (10% >50L, 15% >1Cr, 25% >2Cr, capped at 25% >5Cr in New Regime; 4% Health & Education Cess).

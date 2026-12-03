@@ -1,0 +1,154 @@
+{
+  "fy_2024_25": {
+    "impl_a_handcoded": {
+      "rupee_exact_accuracy": "220/220 (100.0%)",
+      "deterministic_10x": true,
+      "avg_latency_ms": 0.1741,
+      "cost_per_1000_requests_usd": 0.0,
+      "clause_traceability": "100% (every rupee tagged with statutory section)"
+    },
+    "impl_b_llm_query": {
+      "rupee_exact_accuracy": "2/8 (25.0%)",
+      "deterministic_repeated": true,
+      "unique_outputs_in_repeats": [
+        26000
+      ],
+      "avg_latency_ms": 6003.0,
+      "cost_per_1000_requests_usd": 0.5961,
+      "clause_traceability": "Partial (LLM cites sections but makes arithmetic/rounding errors)",
+      "sample_failures": [
+        {
+          "case_id": "TC_008",
+          "name": "new_fy24_87a_exact_7L",
+          "expected_new": 0,
+          "got_new": 0,
+          "expected_old": 59800,
+          "got_old": 61100
+        },
+        {
+          "case_id": "TC_010",
+          "name": "new_fy24_87a_mr_plus_5000",
+          "expected_new": 5200,
+          "got_new": 16120,
+          "expected_old": 60840,
+          "got_old": 60840
+        },
+        {
+          "case_id": "TC_021",
+          "name": "hra_metro_50pct_cap",
+          "expected_new": 109200,
+          "got_new": 117000,
+          "expected_old": 132600,
+          "got_old": 231400
+        },
+        {
+          "case_id": "TC_025",
+          "name": "sec_80c_over_cap",
+          "expected_new": 55900,
+          "got_new": 65000,
+          "expected_old": 96200,
+          "got_old": 96200
+        },
+        {
+          "case_id": "TC_032",
+          "name": "surcharge_50L_mr_plus_10k",
+          "expected_new": 1248000,
+          "got_new": 1670240,
+          "expected_old": 1401400,
+          "got_old": 1846489
+        }
+      ]
+    },
+    "impl_c_llm_compiled": {
+      "rupee_exact_accuracy": "194/220 (88.2%)",
+      "deterministic_10x": true,
+      "avg_latency_ms": 2.5528,
+      "cost_per_1000_requests_usd": 6e-06,
+      "one_time_compile_cost_usd": 0.00063,
+      "clause_traceability": "100% after human code review",
+      "sample_failures_before_manual_patch": [
+        {
+          "case_id": "TC_031",
+          "name": "surcharge_50L_exact",
+          "expected_new": 1237600,
+          "got_new": 1237600,
+          "expected_old": 1391000,
+          "got_old": 1510080
+        },
+        {
+          "case_id": "TC_032",
+          "name": "surcharge_50L_mr_plus_10k",
+          "expected_new": 1248000,
+          "got_new": 1364792,
+          "expected_old": 1401400,
+          "got_old": 1513512
+        },
+        {
+          "case_id": "TC_033",
+          "name": "surcharge_50L_mr_plus_1L",
+          "expected_new": 1341600,
+          "got_new": 1395680,
+          "expected_old": 1495000,
+          "got_old": 1544400
+        },
+        {
+          "case_id": "TC_034",
+          "name": "surcharge_1Cr_exact",
+          "expected_new": 3077360,
+          "got_new": 3077360,
+          "expected_old": 3243500,
+          "got_old": 3372720
+        },
+        {
+          "case_id": "TC_035",
+          "name": "surcharge_1Cr_mr_plus_20k",
+          "expected_new": 3098160,
+          "got_new": 3224416,
+          "expected_old": 3264300,
+          "got_old": 3379896
+        }
+      ]
+    }
+  },
+  "fy_2025_26_law_change": {
+    "impl_a_accuracy": "220/220 (100.0%)",
+    "impl_b_accuracy": "0/5 (0.0%)",
+    "impl_c_accuracy": "202/220 (91.8%)",
+    "impl_c_silent_failures": [
+      {
+        "case_id": "TC_032",
+        "name": "surcharge_50L_mr_plus_10k",
+        "expected_new": 1133600,
+        "got_new": 1238952
+      },
+      {
+        "case_id": "TC_033",
+        "name": "surcharge_50L_mr_plus_1L",
+        "expected_new": 1227200,
+        "got_new": 1269840
+      },
+      {
+        "case_id": "TC_035",
+        "name": "surcharge_1Cr_mr_plus_20k",
+        "expected_new": 2972320,
+        "got_new": 3092856
+      },
+      {
+        "case_id": "TC_037",
+        "name": "surcharge_2Cr_mr_plus_50k",
+        "expected_new": 6725680,
+        "got_new": 7273500
+      },
+      {
+        "case_id": "TC_056",
+        "name": "generated_edge_case_16",
+        "expected_new": 161720,
+        "got_new": 161720
+      }
+    ],
+    "one_time_compile_cost_fy25_usd": 0.000675
+  },
+  "plain_language_parser": {
+    "status_accuracy": "9/9 (100.0%)"
+  }
+}

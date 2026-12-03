@@ -1,0 +1,79 @@
+{
+  "total_rows_profiled": 25000,
+  "real_issues_found": {
+    "closed_earlier_than_created": {
+      "count": 86,
+      "pct": 0.344,
+      "examples": [
+        {
+          "unique_key": "56430946",
+          "agency": "DOT",
+          "created_date": "2023-01-03T09:17:00.000",
+          "closed_date": "2022-12-29T09:17:00.000"
+        },
+        {
+          "unique_key": "56429902",
+          "agency": "DOT",
+          "created_date": "2023-01-03T09:18:00.000",
+          "closed_date": "2022-12-30T09:18:00.000"
+        },
+        {
+          "unique_key": "56427599",
+          "agency": "DOT",
+          "created_date": "2023-01-03T09:19:00.000",
+          "closed_date": "2022-12-30T09:19:00.000"
+        }
+      ]
+    },
+    "unspecified_borough_with_valid_zip": {
+      "count": 2,
+      "pct": 0.008,
+      "examples": [
+        {
+          "unique_key": "56425470",
+          "incident_zip": "11237",
+          "borough": "Unspecified",
+          "complaint_type": "Traffic Signal Condition"
+        },
+        {
+          "unique_key": "56439990",
+          "incident_zip": "11208",
+          "borough": "Unspecified",
+          "complaint_type": "Sewer"
+        }
+      ]
+    },
+    "missing_descriptor": {
+      "count": 263,
+      "pct": 1.052
+    },
+    "closed_status_without_resolution_text": {
+      "count": 65,
+      "pct": 0.26
+    },
+    "missing_coordinates": {
+      "count": 466,
+      "pct": 1.864
+    },
+    "out_of_nyc_bounding_box_coordinates": {
+      "count": 0,
+      "pct": 0.0
+    },
+    "phone_or_email_in_resolution_description": {
+      "count": 751,
+      "pct": 3.004,
+      "examples": [
+        {
+          "unique_key": "56415422",
+          "complaint_type": "Water System",
+          "resolution_description": "The Department of Environment Protection inspected your complaint but could not find the problem you reported. If the condition persists, please call 311 (or 212-639-9675 if calling from a non-New York City area code) with more detailed information to submit a new complaint."
+        },
+        {
+          "unique_key": "56412618",
+          "complaint_type": "Elevator",
+          "resolution_description": "The Department of Buildings reviewed this complaint and closed it. If the problem still exists, please call 311 and file a new complaint. If you are outside of New York City, please call (212) NEW-YORK (212-639-9675)."
+        }
+      ]
+    }
+  }
+}

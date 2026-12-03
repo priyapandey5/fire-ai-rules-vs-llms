@@ -1,0 +1,6225 @@
+{
+  "structured_cases": [
+    {
+      "case_id": "TC_001",
+      "name": "zero_income",
+      "verified_against_official_portal": true,
+      "input": {
+        "gross_salary": 0
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 0,
+        "new_total_tax": 0,
+        "recommended": "either"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 0,
+        "new_total_tax": 0,
+        "recommended": "either"
+      }
+    },
+    {
+      "case_id": "TC_002",
+      "name": "below_old_exempt",
+      "verified_against_official_portal": true,
+      "input": {
+        "gross_salary": 250000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 0,
+        "new_total_tax": 0,
+        "recommended": "either"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 0,
+        "new_total_tax": 0,
+        "recommended": "either"
+      }
+    },
+    {
+      "case_id": "TC_003",
+      "name": "old_5pct_boundary",
+      "verified_against_official_portal": true,
+      "input": {
+        "gross_salary": 300000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 0,
+        "new_total_tax": 0,
+        "recommended": "either"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 0,
+        "new_total_tax": 0,
+        "recommended": "either"
+      }
+    },
+    {
+      "case_id": "TC_004",
+      "name": "new_exempt_boundary",
+      "verified_against_official_portal": true,
+      "input": {
+        "gross_salary": 375000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 0,
+        "new_total_tax": 0,
+        "recommended": "either"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 0,
+        "new_total_tax": 0,
+        "recommended": "either"
+      }
+    },
+    {
+      "case_id": "TC_005",
+      "name": "old_87a_exact_5L",
+      "verified_against_official_portal": true,
+      "input": {
+        "gross_salary": 550000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 0,
+        "new_total_tax": 0,
+        "recommended": "either"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 0,
+        "new_total_tax": 0,
+        "recommended": "either"
+      }
+    },
+    {
+      "case_id": "TC_006",
+      "name": "old_87a_cliff_plus_1_rupee",
+      "verified_against_official_portal": true,
+      "input": {
+        "gross_salary": 550001
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 13000,
+        "new_total_tax": 0,
+        "recommended": "new"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 13000,
+        "new_total_tax": 0,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_007",
+      "name": "old_87a_cliff_plus_100",
+      "verified_against_official_portal": true,
+      "input": {
+        "gross_salary": 550100
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 13021,
+        "new_total_tax": 0,
+        "recommended": "new"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 13021,
+        "new_total_tax": 0,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_008",
+      "name": "new_fy24_87a_exact_7L",
+      "verified_against_official_portal": true,
+      "input": {
+        "gross_salary": 775000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 59800,
+        "new_total_tax": 0,
+        "recommended": "new"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 59800,
+        "new_total_tax": 0,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_009",
+      "name": "new_fy24_87a_mr_plus_1",
+      "verified_against_official_portal": true,
+      "input": {
+        "gross_salary": 775001
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 59800,
+        "new_total_tax": 1,
+        "recommended": "new"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 59800,
+        "new_total_tax": 0,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_010",
+      "name": "new_fy24_87a_mr_plus_5000",
+      "verified_against_official_portal": true,
+      "input": {
+        "gross_salary": 780000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 60840,
+        "new_total_tax": 5200,
+        "recommended": "new"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 60840,
+        "new_total_tax": 0,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_011",
+      "name": "new_fy24_87a_mr_plus_20000",
+      "verified_against_official_portal": true,
+      "input": {
+        "gross_salary": 795000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 63960,
+        "new_total_tax": 20800,
+        "recommended": "new"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 63960,
+        "new_total_tax": 0,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_012",
+      "name": "new_fy24_87a_mr_breakeven",
+      "verified_against_official_portal": true,
+      "input": {
+        "gross_salary": 802778
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 65578,
+        "new_total_tax": 23689,
+        "recommended": "new"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 65578,
+        "new_total_tax": 0,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_013",
+      "name": "old_10L_slab_edge",
+      "verified_against_official_portal": true,
+      "input": {
+        "gross_salary": 1050000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 117000,
+        "new_total_tax": 49400,
+        "recommended": "new"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 117000,
+        "new_total_tax": 0,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_014",
+      "name": "old_10L_plus_1",
+      "verified_against_official_portal": true,
+      "input": {
+        "gross_salary": 1050001
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 117000,
+        "new_total_tax": 49400,
+        "recommended": "new"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 117000,
+        "new_total_tax": 0,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_015",
+      "name": "new_fy25_87a_exact_12L",
+      "verified_against_official_portal": true,
+      "input": {
+        "gross_salary": 1275000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 187200,
+        "new_total_tax": 83200,
+        "recommended": "new"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 187200,
+        "new_total_tax": 0,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_016",
+      "name": "new_fy25_87a_mr_plus_1",
+      "verified_against_official_portal": true,
+      "input": {
+        "gross_salary": 1275001
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 187200,
+        "new_total_tax": 83200,
+        "recommended": "new"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 187200,
+        "new_total_tax": 1,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_017",
+      "name": "new_fy25_87a_mr_plus_10000",
+      "verified_against_official_portal": true,
+      "input": {
+        "gross_salary": 1285000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 190320,
+        "new_total_tax": 85280,
+        "recommended": "new"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 190320,
+        "new_total_tax": 10400,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_018",
+      "name": "new_fy25_87a_mr_plus_50000",
+      "verified_against_official_portal": true,
+      "input": {
+        "gross_salary": 1325000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 202800,
+        "new_total_tax": 93600,
+        "recommended": "new"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 202800,
+        "new_total_tax": 52000,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_019",
+      "name": "new_fy24_15L_slab_edge",
+      "verified_against_official_portal": true,
+      "input": {
+        "gross_salary": 1575000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 280800,
+        "new_total_tax": 145600,
+        "recommended": "new"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 280800,
+        "new_total_tax": 109200,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_020",
+      "name": "new_fy25_24L_slab_edge",
+      "verified_against_official_portal": true,
+      "input": {
+        "gross_salary": 2475000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 561600,
+        "new_total_tax": 426400,
+        "recommended": "new"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 561600,
+        "new_total_tax": 312000,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_021",
+      "name": "hra_metro_50pct_cap",
+      "verified_against_official_portal": true,
+      "input": {
+        "gross_salary": 1400000,
+        "basic_salary": 600000,
+        "hra_received": 360000,
+        "rent_paid": 420000,
+        "is_metro": true
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 132600,
+        "new_total_tax": 109200,
+        "recommended": "new"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 132600,
+        "new_total_tax": 81900,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_022",
+      "name": "hra_non_metro_40pct_cap",
+      "verified_against_official_portal": true,
+      "input": {
+        "gross_salary": 1400000,
+        "basic_salary": 600000,
+        "hra_received": 360000,
+        "rent_paid": 420000,
+        "is_metro": false
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 151320,
+        "new_total_tax": 109200,
+        "recommended": "new"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 151320,
+        "new_total_tax": 81900,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_023",
+      "name": "hra_rent_below_10pct_basic_zero_exempt",
+      "verified_against_official_portal": true,
+      "input": {
+        "gross_salary": 1200000,
+        "basic_salary": 600000,
+        "hra_received": 240000,
+        "rent_paid": 55000,
+        "is_metro": true
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 163800,
+        "new_total_tax": 71500,
+        "recommended": "new"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 163800,
+        "new_total_tax": 0,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_024",
+      "name": "hra_actual_hra_is_lowest",
+      "verified_against_official_portal": true,
+      "input": {
+        "gross_salary": 1200000,
+        "basic_salary": 600000,
+        "hra_received": 120000,
+        "rent_paid": 300000,
+        "is_metro": true
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 126360,
+        "new_total_tax": 71500,
+        "recommended": "new"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 126360,
+        "new_total_tax": 0,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_025",
+      "name": "sec_80c_over_cap",
+      "verified_against_official_portal": true,
+      "input": {
+        "gross_salary": 1100000,
+        "sec_80c": 250000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 96200,
+        "new_total_tax": 55900,
+        "recommended": "new"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 96200,
+        "new_total_tax": 0,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_026",
+      "name": "sec_80c_plus_nps",
+      "verified_against_official_portal": true,
+      "input": {
+        "gross_salary": 1100000,
+        "sec_80c": 150000,
+        "sec_80ccd_1b": 70000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 85800,
+        "new_total_tax": 55900,
+        "recommended": "new"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 85800,
+        "new_total_tax": 0,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_027",
+      "name": "sec_80d_non_senior_max",
+      "verified_against_official_portal": true,
+      "input": {
+        "gross_salary": 1200000,
+        "sec_80d_self": 35000,
+        "sec_80d_parents": 40000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 148200,
+        "new_total_tax": 71500,
+        "recommended": "new"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 148200,
+        "new_total_tax": 0,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_028",
+      "name": "sec_80d_senior_parents_max",
+      "verified_against_official_portal": true,
+      "input": {
+        "gross_salary": 1500000,
+        "sec_80d_self": 25000,
+        "sec_80d_parents": 60000,
+        "is_parents_senior": true
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 234000,
+        "new_total_tax": 130000,
+        "recommended": "new"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 234000,
+        "new_total_tax": 97500,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_029",
+      "name": "sec_80d_both_senior_1L_max",
+      "verified_against_official_portal": true,
+      "input": {
+        "gross_salary": 1800000,
+        "sec_80d_self": 55000,
+        "sec_80d_parents": 55000,
+        "is_self_senior": true,
+        "is_parents_senior": true
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 319800,
+        "new_total_tax": 215800,
+        "recommended": "new"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 319800,
+        "new_total_tax": 150800,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_030",
+      "name": "home_loan_24b_over_cap",
+      "verified_against_official_portal": true,
+      "input": {
+        "gross_salary": 1600000,
+        "home_loan_interest": 320000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 226200,
+        "new_total_tax": 153400,
+        "recommended": "new"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 226200,
+        "new_total_tax": 113100,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_031",
+      "name": "surcharge_50L_exact",
+      "verified_against_official_portal": true,
+      "input": {
+        "gross_salary": 5075000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 1391000,
+        "new_total_tax": 1237600,
+        "recommended": "new"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 1391000,
+        "new_total_tax": 1123200,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_032",
+      "name": "surcharge_50L_mr_plus_10k",
+      "verified_against_official_portal": true,
+      "input": {
+        "gross_salary": 5085000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 1401400,
+        "new_total_tax": 1248000,
+        "recommended": "new"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 1401400,
+        "new_total_tax": 1133600,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_033",
+      "name": "surcharge_50L_mr_plus_1L",
+      "verified_against_official_portal": true,
+      "input": {
+        "gross_salary": 5175000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 1495000,
+        "new_total_tax": 1341600,
+        "recommended": "new"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 1495000,
+        "new_total_tax": 1227200,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_034",
+      "name": "surcharge_1Cr_exact",
+      "verified_against_official_portal": true,
+      "input": {
+        "gross_salary": 10075000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 3243500,
+        "new_total_tax": 3077360,
+        "recommended": "new"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 3243500,
+        "new_total_tax": 2951520,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_035",
+      "name": "surcharge_1Cr_mr_plus_20k",
+      "verified_against_official_portal": true,
+      "input": {
+        "gross_salary": 10095000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 3264300,
+        "new_total_tax": 3098160,
+        "recommended": "new"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 3264300,
+        "new_total_tax": 2972320,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_036",
+      "name": "surcharge_2Cr_exact",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 20075000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 6977750,
+        "new_total_tax": 6805240,
+        "recommended": "new"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 6977750,
+        "new_total_tax": 6673680,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_037",
+      "name": "surcharge_2Cr_mr_plus_50k",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 20125000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 7029750,
+        "new_total_tax": 6857240,
+        "recommended": "new"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 7029750,
+        "new_total_tax": 6725680,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_038",
+      "name": "surcharge_5Cr_exact",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 50075000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 19282250,
+        "new_total_tax": 19097000,
+        "recommended": "new"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 19282250,
+        "new_total_tax": 18954000,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_039",
+      "name": "surcharge_5Cr_old_37_vs_new_25_mr",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 50200000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 19412250,
+        "new_total_tax": 19145750,
+        "recommended": "new"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 19412250,
+        "new_total_tax": 19002750,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_040",
+      "name": "surcharge_6Cr_old_37_vs_new_25",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 60000000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 25357878,
+        "new_total_tax": 22967750,
+        "recommended": "new"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 25357878,
+        "new_total_tax": 22824750,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_041",
+      "name": "generated_edge_case_1",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 480000,
+        "basic_salary": 216000,
+        "hra_received": 108000,
+        "rent_paid": 97200,
+        "is_metro": true,
+        "sec_80c": 50000,
+        "sec_80ccd_1b": 0,
+        "sec_80d_self": 25000,
+        "sec_80d_parents": 0,
+        "is_self_senior": true,
+        "is_parents_senior": false,
+        "home_loan_interest": 250000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 0,
+        "new_total_tax": 0,
+        "recommended": "either"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 0,
+        "new_total_tax": 0,
+        "recommended": "either"
+      }
+    },
+    {
+      "case_id": "TC_042",
+      "name": "generated_edge_case_2",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 520000,
+        "basic_salary": 234000,
+        "hra_received": 117000,
+        "rent_paid": 18720,
+        "is_metro": true,
+        "sec_80c": 50000,
+        "sec_80ccd_1b": 50000,
+        "sec_80d_self": 25000,
+        "sec_80d_parents": 0,
+        "is_self_senior": true,
+        "is_parents_senior": false,
+        "home_loan_interest": 250000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 0,
+        "new_total_tax": 0,
+        "recommended": "either"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 0,
+        "new_total_tax": 0,
+        "recommended": "either"
+      }
+    },
+    {
+      "case_id": "TC_043",
+      "name": "generated_edge_case_3",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 550501,
+        "basic_salary": 0,
+        "hra_received": 0,
+        "rent_paid": 0,
+        "is_metro": false,
+        "sec_80c": 0,
+        "sec_80ccd_1b": 0,
+        "sec_80d_self": 25000,
+        "sec_80d_parents": 20000,
+        "is_self_senior": false,
+        "is_parents_senior": true,
+        "home_loan_interest": 120000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 0,
+        "new_total_tax": 0,
+        "recommended": "either"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 0,
+        "new_total_tax": 0,
+        "recommended": "either"
+      }
+    },
+    {
+      "case_id": "TC_044",
+      "name": "generated_edge_case_4",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 650001,
+        "basic_salary": 0,
+        "hra_received": 0,
+        "rent_paid": 0,
+        "is_metro": true,
+        "sec_80c": 0,
+        "sec_80ccd_1b": 25000,
+        "sec_80d_self": 0,
+        "sec_80d_parents": 20000,
+        "is_self_senior": false,
+        "is_parents_senior": true,
+        "home_loan_interest": 0
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 24440,
+        "new_total_tax": 0,
+        "recommended": "new"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 24440,
+        "new_total_tax": 0,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_045",
+      "name": "generated_edge_case_5",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 777700,
+        "basic_salary": 349965,
+        "hra_received": 174982,
+        "rent_paid": 209979,
+        "is_metro": true,
+        "sec_80c": 150000,
+        "sec_80ccd_1b": 50000,
+        "sec_80d_self": 25000,
+        "sec_80d_parents": 20000,
+        "is_self_senior": true,
+        "is_parents_senior": false,
+        "home_loan_interest": 0
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 0,
+        "new_total_tax": 2808,
+        "recommended": "old"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 0,
+        "new_total_tax": 0,
+        "recommended": "either"
+      }
+    },
+    {
+      "case_id": "TC_046",
+      "name": "generated_edge_case_6",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 790000,
+        "basic_salary": 355500,
+        "hra_received": 177750,
+        "rent_paid": 159975,
+        "is_metro": true,
+        "sec_80c": 50000,
+        "sec_80ccd_1b": 0,
+        "sec_80d_self": 15000,
+        "sec_80d_parents": 20000,
+        "is_self_senior": false,
+        "is_parents_senior": true,
+        "home_loan_interest": 120000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 0,
+        "new_total_tax": 15600,
+        "recommended": "old"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 0,
+        "new_total_tax": 0,
+        "recommended": "either"
+      }
+    },
+    {
+      "case_id": "TC_047",
+      "name": "generated_edge_case_7",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 850500,
+        "basic_salary": 0,
+        "hra_received": 0,
+        "rent_paid": 0,
+        "is_metro": true,
+        "sec_80c": 150000,
+        "sec_80ccd_1b": 50000,
+        "sec_80d_self": 25000,
+        "sec_80d_parents": 50000,
+        "is_self_senior": false,
+        "is_parents_senior": false,
+        "home_loan_interest": 120000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 0,
+        "new_total_tax": 28652,
+        "recommended": "old"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 0,
+        "new_total_tax": 0,
+        "recommended": "either"
+      }
+    },
+    {
+      "case_id": "TC_048",
+      "name": "generated_edge_case_8",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 950001,
+        "basic_salary": 0,
+        "hra_received": 0,
+        "rent_paid": 0,
+        "is_metro": false,
+        "sec_80c": 150000,
+        "sec_80ccd_1b": 50000,
+        "sec_80d_self": 25000,
+        "sec_80d_parents": 50000,
+        "is_self_senior": false,
+        "is_parents_senior": true,
+        "home_loan_interest": 0
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 39000,
+        "new_total_tax": 39000,
+        "recommended": "either"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 39000,
+        "new_total_tax": 0,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_049",
+      "name": "generated_edge_case_9",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 1050001,
+        "basic_salary": 472500,
+        "hra_received": 236250,
+        "rent_paid": 212625,
+        "is_metro": false,
+        "sec_80c": 150000,
+        "sec_80ccd_1b": 0,
+        "sec_80d_self": 0,
+        "sec_80d_parents": 50000,
+        "is_self_senior": true,
+        "is_parents_senior": true,
+        "home_loan_interest": 120000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 16042,
+        "new_total_tax": 49400,
+        "recommended": "old"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 16042,
+        "new_total_tax": 0,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_050",
+      "name": "generated_edge_case_10",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 1152500,
+        "basic_salary": 0,
+        "hra_received": 0,
+        "rent_paid": 0,
+        "is_metro": false,
+        "sec_80c": 50000,
+        "sec_80ccd_1b": 25000,
+        "sec_80d_self": 0,
+        "sec_80d_parents": 0,
+        "is_self_senior": true,
+        "is_parents_senior": true,
+        "home_loan_interest": 250000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 81120,
+        "new_total_tax": 64090,
+        "recommended": "new"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 81120,
+        "new_total_tax": 0,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_051",
+      "name": "generated_edge_case_11",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 1285000,
+        "basic_salary": 0,
+        "hra_received": 0,
+        "rent_paid": 0,
+        "is_metro": false,
+        "sec_80c": 50000,
+        "sec_80ccd_1b": 0,
+        "sec_80d_self": 25000,
+        "sec_80d_parents": 20000,
+        "is_self_senior": false,
+        "is_parents_senior": false,
+        "home_loan_interest": 0
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 160680,
+        "new_total_tax": 85280,
+        "recommended": "new"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 160680,
+        "new_total_tax": 10400,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_052",
+      "name": "generated_edge_case_12",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 1280001,
+        "basic_salary": 576000,
+        "hra_received": 288000,
+        "rent_paid": 345600,
+        "is_metro": true,
+        "sec_80c": 180000,
+        "sec_80ccd_1b": 25000,
+        "sec_80d_self": 25000,
+        "sec_80d_parents": 20000,
+        "is_self_senior": true,
+        "is_parents_senior": true,
+        "home_loan_interest": 0
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 59176,
+        "new_total_tax": 84240,
+        "recommended": "old"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 59176,
+        "new_total_tax": 5201,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_053",
+      "name": "generated_edge_case_13",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 1350000,
+        "basic_salary": 0,
+        "hra_received": 0,
+        "rent_paid": 0,
+        "is_metro": false,
+        "sec_80c": 0,
+        "sec_80ccd_1b": 25000,
+        "sec_80d_self": 15000,
+        "sec_80d_parents": 0,
+        "is_self_senior": false,
+        "is_parents_senior": false,
+        "home_loan_interest": 200000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 135720,
+        "new_total_tax": 98800,
+        "recommended": "new"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 135720,
+        "new_total_tax": 74100,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_054",
+      "name": "generated_edge_case_14",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 1460000,
+        "basic_salary": 657000,
+        "hra_received": 328500,
+        "rent_paid": 52560,
+        "is_metro": false,
+        "sec_80c": 50000,
+        "sec_80ccd_1b": 0,
+        "sec_80d_self": 15000,
+        "sec_80d_parents": 0,
+        "is_self_senior": true,
+        "is_parents_senior": false,
+        "home_loan_interest": 200000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 162240,
+        "new_total_tax": 121680,
+        "recommended": "new"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 162240,
+        "new_total_tax": 91260,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_055",
+      "name": "generated_edge_case_15",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 1602500,
+        "basic_salary": 721125,
+        "hra_received": 360562,
+        "rent_paid": 57690,
+        "is_metro": false,
+        "sec_80c": 150000,
+        "sec_80ccd_1b": 0,
+        "sec_80d_self": 0,
+        "sec_80d_parents": 0,
+        "is_self_senior": true,
+        "is_parents_senior": false,
+        "home_loan_interest": 0
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 242580,
+        "new_total_tax": 154180,
+        "recommended": "new"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 242580,
+        "new_total_tax": 113490,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_056",
+      "name": "generated_edge_case_16",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 1852500,
+        "basic_salary": 833625,
+        "hra_received": 416812,
+        "rent_paid": 208406,
+        "is_metro": true,
+        "sec_80c": 180000,
+        "sec_80ccd_1b": 50000,
+        "sec_80d_self": 0,
+        "sec_80d_parents": 20000,
+        "is_self_senior": true,
+        "is_parents_senior": true,
+        "home_loan_interest": 120000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 222287,
+        "new_total_tax": 232180,
+        "recommended": "old"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 222287,
+        "new_total_tax": 161720,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_057",
+      "name": "generated_edge_case_17",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 2110000,
+        "basic_salary": 949500,
+        "hra_received": 474750,
+        "rent_paid": 427275,
+        "is_metro": false,
+        "sec_80c": 150000,
+        "sec_80ccd_1b": 25000,
+        "sec_80d_self": 25000,
+        "sec_80d_parents": 20000,
+        "is_self_senior": false,
+        "is_parents_senior": false,
+        "home_loan_interest": 120000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 237955,
+        "new_total_tax": 312520,
+        "recommended": "old"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 237955,
+        "new_total_tax": 217100,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_058",
+      "name": "generated_edge_case_18",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 2475000,
+        "basic_salary": 0,
+        "hra_received": 0,
+        "rent_paid": 0,
+        "is_metro": true,
+        "sec_80c": 50000,
+        "sec_80ccd_1b": 50000,
+        "sec_80d_self": 0,
+        "sec_80d_parents": 0,
+        "is_self_senior": false,
+        "is_parents_senior": false,
+        "home_loan_interest": 120000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 492960,
+        "new_total_tax": 426400,
+        "recommended": "new"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 492960,
+        "new_total_tax": 312000,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_059",
+      "name": "generated_edge_case_19",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 2800000,
+        "basic_salary": 1260000,
+        "hra_received": 630000,
+        "rent_paid": 567000,
+        "is_metro": true,
+        "sec_80c": 50000,
+        "sec_80ccd_1b": 25000,
+        "sec_80d_self": 25000,
+        "sec_80d_parents": 20000,
+        "is_self_senior": false,
+        "is_parents_senior": false,
+        "home_loan_interest": 250000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 425568,
+        "new_total_tax": 527800,
+        "recommended": "old"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 425568,
+        "new_total_tax": 413400,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_060",
+      "name": "generated_edge_case_20",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 3500001,
+        "basic_salary": 0,
+        "hra_received": 0,
+        "rent_paid": 0,
+        "is_metro": false,
+        "sec_80c": 50000,
+        "sec_80ccd_1b": 0,
+        "sec_80d_self": 0,
+        "sec_80d_parents": 50000,
+        "is_self_senior": false,
+        "is_parents_senior": true,
+        "home_loan_interest": 250000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 787800,
+        "new_total_tax": 746200,
+        "recommended": "new"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 787800,
+        "new_total_tax": 631800,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_061",
+      "name": "generated_edge_case_21",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 4502500,
+        "basic_salary": 0,
+        "hra_received": 0,
+        "rent_paid": 0,
+        "is_metro": true,
+        "sec_80c": 0,
+        "sec_80ccd_1b": 0,
+        "sec_80d_self": 15000,
+        "sec_80d_parents": 50000,
+        "is_self_senior": false,
+        "is_parents_senior": false,
+        "home_loan_interest": 120000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 1144260,
+        "new_total_tax": 1058980,
+        "recommended": "new"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 1144260,
+        "new_total_tax": 944580,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_062",
+      "name": "generated_edge_case_22",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 5090001,
+        "basic_salary": 2290500,
+        "hra_received": 1145250,
+        "rent_paid": 1374300,
+        "is_metro": true,
+        "sec_80c": 180000,
+        "sec_80ccd_1b": 0,
+        "sec_80d_self": 15000,
+        "sec_80d_parents": 20000,
+        "is_self_senior": false,
+        "is_parents_senior": false,
+        "home_loan_interest": 250000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 900042,
+        "new_total_tax": 1253201,
+        "recommended": "old"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 900042,
+        "new_total_tax": 1138801,
+        "recommended": "old"
+      }
+    },
+    {
+      "case_id": "TC_063",
+      "name": "generated_edge_case_23",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 7510000,
+        "basic_salary": 3379500,
+        "hra_received": 1689750,
+        "rent_paid": 270360,
+        "is_metro": true,
+        "sec_80c": 0,
+        "sec_80ccd_1b": 0,
+        "sec_80d_self": 0,
+        "sec_80d_parents": 20000,
+        "is_self_senior": false,
+        "is_parents_senior": true,
+        "home_loan_interest": 120000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 2297724,
+        "new_total_tax": 2197052,
+        "recommended": "new"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 2297724,
+        "new_total_tax": 2071212,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_064",
+      "name": "generated_edge_case_24",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 10102500,
+        "basic_salary": 4546125,
+        "hra_received": 2273062,
+        "rent_paid": 1136531,
+        "is_metro": false,
+        "sec_80c": 0,
+        "sec_80ccd_1b": 25000,
+        "sec_80d_self": 15000,
+        "sec_80d_parents": 20000,
+        "is_self_senior": false,
+        "is_parents_senior": true,
+        "home_loan_interest": 250000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 2912252,
+        "new_total_tax": 3105960,
+        "recommended": "old"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 2912252,
+        "new_total_tax": 2980120,
+        "recommended": "old"
+      }
+    },
+    {
+      "case_id": "TC_065",
+      "name": "generated_edge_case_25",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 15000001,
+        "basic_salary": 6750000,
+        "hra_received": 3375000,
+        "rent_paid": 3037500,
+        "is_metro": true,
+        "sec_80c": 0,
+        "sec_80ccd_1b": 50000,
+        "sec_80d_self": 25000,
+        "sec_80d_parents": 50000,
+        "is_self_senior": false,
+        "is_parents_senior": true,
+        "home_loan_interest": 0
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 4247295,
+        "new_total_tax": 4984330,
+        "recommended": "old"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 4247295,
+        "new_total_tax": 4852770,
+        "recommended": "old"
+      }
+    },
+    {
+      "case_id": "TC_066",
+      "name": "generated_edge_case_26",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 25000000,
+        "basic_salary": 0,
+        "hra_received": 0,
+        "rent_paid": 0,
+        "is_metro": true,
+        "sec_80c": 0,
+        "sec_80ccd_1b": 50000,
+        "sec_80d_self": 0,
+        "sec_80d_parents": 0,
+        "is_self_senior": false,
+        "is_parents_senior": false,
+        "home_loan_interest": 120000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 9420450,
+        "new_total_tax": 9317750,
+        "recommended": "new"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 9420450,
+        "new_total_tax": 9174750,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_067",
+      "name": "generated_edge_case_27",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 55002500,
+        "basic_salary": 24751125,
+        "hra_received": 12375562,
+        "rent_paid": 6187781,
+        "is_metro": true,
+        "sec_80c": 0,
+        "sec_80ccd_1b": 25000,
+        "sec_80d_self": 25000,
+        "sec_80d_parents": 50000,
+        "is_self_senior": true,
+        "is_parents_senior": true,
+        "home_loan_interest": 200000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 20233675,
+        "new_total_tax": 21018725,
+        "recommended": "old"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 20233675,
+        "new_total_tax": 20875725,
+        "recommended": "old"
+      }
+    },
+    {
+      "case_id": "TC_068",
+      "name": "generated_edge_case_28",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 480001,
+        "basic_salary": 0,
+        "hra_received": 0,
+        "rent_paid": 0,
+        "is_metro": true,
+        "sec_80c": 150000,
+        "sec_80ccd_1b": 25000,
+        "sec_80d_self": 0,
+        "sec_80d_parents": 50000,
+        "is_self_senior": true,
+        "is_parents_senior": true,
+        "home_loan_interest": 250000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 0,
+        "new_total_tax": 0,
+        "recommended": "either"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 0,
+        "new_total_tax": 0,
+        "recommended": "either"
+      }
+    },
+    {
+      "case_id": "TC_069",
+      "name": "generated_edge_case_29",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 520500,
+        "basic_salary": 234225,
+        "hra_received": 117112,
+        "rent_paid": 18738,
+        "is_metro": false,
+        "sec_80c": 0,
+        "sec_80ccd_1b": 0,
+        "sec_80d_self": 25000,
+        "sec_80d_parents": 0,
+        "is_self_senior": true,
+        "is_parents_senior": true,
+        "home_loan_interest": 120000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 0,
+        "new_total_tax": 0,
+        "recommended": "either"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 0,
+        "new_total_tax": 0,
+        "recommended": "either"
+      }
+    },
+    {
+      "case_id": "TC_070",
+      "name": "generated_edge_case_30",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 551000,
+        "basic_salary": 247950,
+        "hra_received": 123975,
+        "rent_paid": 61987,
+        "is_metro": false,
+        "sec_80c": 150000,
+        "sec_80ccd_1b": 0,
+        "sec_80d_self": 15000,
+        "sec_80d_parents": 50000,
+        "is_self_senior": true,
+        "is_parents_senior": true,
+        "home_loan_interest": 0
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 0,
+        "new_total_tax": 0,
+        "recommended": "either"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 0,
+        "new_total_tax": 0,
+        "recommended": "either"
+      }
+    },
+    {
+      "case_id": "TC_071",
+      "name": "generated_edge_case_31",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 660000,
+        "basic_salary": 0,
+        "hra_received": 0,
+        "rent_paid": 0,
+        "is_metro": true,
+        "sec_80c": 50000,
+        "sec_80ccd_1b": 25000,
+        "sec_80d_self": 0,
+        "sec_80d_parents": 0,
+        "is_self_senior": true,
+        "is_parents_senior": false,
+        "home_loan_interest": 200000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 0,
+        "new_total_tax": 0,
+        "recommended": "either"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 0,
+        "new_total_tax": 0,
+        "recommended": "either"
+      }
+    },
+    {
+      "case_id": "TC_072",
+      "name": "generated_edge_case_32",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 775700,
+        "basic_salary": 349065,
+        "hra_received": 174532,
+        "rent_paid": 157079,
+        "is_metro": true,
+        "sec_80c": 150000,
+        "sec_80ccd_1b": 50000,
+        "sec_80d_self": 15000,
+        "sec_80d_parents": 20000,
+        "is_self_senior": false,
+        "is_parents_senior": false,
+        "home_loan_interest": 250000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 0,
+        "new_total_tax": 728,
+        "recommended": "old"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 0,
+        "new_total_tax": 0,
+        "recommended": "either"
+      }
+    },
+    {
+      "case_id": "TC_073",
+      "name": "generated_edge_case_33",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 790500,
+        "basic_salary": 355725,
+        "hra_received": 177862,
+        "rent_paid": 28458,
+        "is_metro": false,
+        "sec_80c": 50000,
+        "sec_80ccd_1b": 50000,
+        "sec_80d_self": 15000,
+        "sec_80d_parents": 0,
+        "is_self_senior": true,
+        "is_parents_senior": true,
+        "home_loan_interest": 250000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 0,
+        "new_total_tax": 16120,
+        "recommended": "old"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 0,
+        "new_total_tax": 0,
+        "recommended": "either"
+      }
+    },
+    {
+      "case_id": "TC_074",
+      "name": "generated_edge_case_34",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 860000,
+        "basic_salary": 387000,
+        "hra_received": 193500,
+        "rent_paid": 30960,
+        "is_metro": true,
+        "sec_80c": 50000,
+        "sec_80ccd_1b": 50000,
+        "sec_80d_self": 0,
+        "sec_80d_parents": 20000,
+        "is_self_senior": true,
+        "is_parents_senior": false,
+        "home_loan_interest": 250000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 0,
+        "new_total_tax": 29640,
+        "recommended": "old"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 0,
+        "new_total_tax": 0,
+        "recommended": "either"
+      }
+    },
+    {
+      "case_id": "TC_075",
+      "name": "generated_edge_case_35",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 950001,
+        "basic_salary": 427500,
+        "hra_received": 213750,
+        "rent_paid": 192375,
+        "is_metro": false,
+        "sec_80c": 0,
+        "sec_80ccd_1b": 25000,
+        "sec_80d_self": 0,
+        "sec_80d_parents": 50000,
+        "is_self_senior": false,
+        "is_parents_senior": false,
+        "home_loan_interest": 200000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 13078,
+        "new_total_tax": 39000,
+        "recommended": "old"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 13078,
+        "new_total_tax": 0,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_076",
+      "name": "generated_edge_case_36",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 1060000,
+        "basic_salary": 0,
+        "hra_received": 0,
+        "rent_paid": 0,
+        "is_metro": true,
+        "sec_80c": 50000,
+        "sec_80ccd_1b": 0,
+        "sec_80d_self": 0,
+        "sec_80d_parents": 20000,
+        "is_self_senior": false,
+        "is_parents_senior": false,
+        "home_loan_interest": 200000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 62920,
+        "new_total_tax": 50440,
+        "recommended": "new"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 62920,
+        "new_total_tax": 0,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_077",
+      "name": "generated_edge_case_37",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 1152500,
+        "basic_salary": 518625,
+        "hra_received": 259312,
+        "rent_paid": 233381,
+        "is_metro": true,
+        "sec_80c": 0,
+        "sec_80ccd_1b": 25000,
+        "sec_80d_self": 0,
+        "sec_80d_parents": 20000,
+        "is_self_senior": false,
+        "is_parents_senior": false,
+        "home_loan_interest": 250000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 49604,
+        "new_total_tax": 64090,
+        "recommended": "old"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 49604,
+        "new_total_tax": 0,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_078",
+      "name": "generated_edge_case_38",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 1275500,
+        "basic_salary": 0,
+        "hra_received": 0,
+        "rent_paid": 0,
+        "is_metro": true,
+        "sec_80c": 50000,
+        "sec_80ccd_1b": 0,
+        "sec_80d_self": 25000,
+        "sec_80d_parents": 0,
+        "is_self_senior": false,
+        "is_parents_senior": true,
+        "home_loan_interest": 200000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 106704,
+        "new_total_tax": 83304,
+        "recommended": "new"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 106704,
+        "new_total_tax": 520,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_079",
+      "name": "generated_edge_case_39",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 1280000,
+        "basic_salary": 0,
+        "hra_received": 0,
+        "rent_paid": 0,
+        "is_metro": false,
+        "sec_80c": 180000,
+        "sec_80ccd_1b": 50000,
+        "sec_80d_self": 25000,
+        "sec_80d_parents": 20000,
+        "is_self_senior": false,
+        "is_parents_senior": false,
+        "home_loan_interest": 200000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 72280,
+        "new_total_tax": 84240,
+        "recommended": "old"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 72280,
+        "new_total_tax": 5200,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_080",
+      "name": "generated_edge_case_40",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 1350001,
+        "basic_salary": 0,
+        "hra_received": 0,
+        "rent_paid": 0,
+        "is_metro": true,
+        "sec_80c": 0,
+        "sec_80ccd_1b": 50000,
+        "sec_80d_self": 15000,
+        "sec_80d_parents": 20000,
+        "is_self_senior": true,
+        "is_parents_senior": true,
+        "home_loan_interest": 250000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 121680,
+        "new_total_tax": 98800,
+        "recommended": "new"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 121680,
+        "new_total_tax": 74100,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_081",
+      "name": "generated_edge_case_41",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 1460000,
+        "basic_salary": 657000,
+        "hra_received": 328500,
+        "rent_paid": 394200,
+        "is_metro": true,
+        "sec_80c": 150000,
+        "sec_80ccd_1b": 0,
+        "sec_80d_self": 25000,
+        "sec_80d_parents": 20000,
+        "is_self_senior": false,
+        "is_parents_senior": false,
+        "home_loan_interest": 200000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 51792,
+        "new_total_tax": 121680,
+        "recommended": "old"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 51792,
+        "new_total_tax": 91260,
+        "recommended": "old"
+      }
+    },
+    {
+      "case_id": "TC_082",
+      "name": "generated_edge_case_42",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 1602500,
+        "basic_salary": 721125,
+        "hra_received": 360562,
+        "rent_paid": 324506,
+        "is_metro": false,
+        "sec_80c": 0,
+        "sec_80ccd_1b": 50000,
+        "sec_80d_self": 15000,
+        "sec_80d_parents": 50000,
+        "is_self_senior": false,
+        "is_parents_senior": true,
+        "home_loan_interest": 200000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 113902,
+        "new_total_tax": 154180,
+        "recommended": "old"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 113902,
+        "new_total_tax": 113490,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_083",
+      "name": "generated_edge_case_43",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 1852500,
+        "basic_salary": 0,
+        "hra_received": 0,
+        "rent_paid": 0,
+        "is_metro": true,
+        "sec_80c": 50000,
+        "sec_80ccd_1b": 25000,
+        "sec_80d_self": 25000,
+        "sec_80d_parents": 20000,
+        "is_self_senior": true,
+        "is_parents_senior": false,
+        "home_loan_interest": 200000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 267540,
+        "new_total_tax": 232180,
+        "recommended": "new"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 267540,
+        "new_total_tax": 161720,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_084",
+      "name": "generated_edge_case_44",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 2102500,
+        "basic_salary": 946125,
+        "hra_received": 473062,
+        "rent_paid": 425756,
+        "is_metro": false,
+        "sec_80c": 50000,
+        "sec_80ccd_1b": 25000,
+        "sec_80d_self": 25000,
+        "sec_80d_parents": 50000,
+        "is_self_senior": true,
+        "is_parents_senior": true,
+        "home_loan_interest": 250000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 232863,
+        "new_total_tax": 310180,
+        "recommended": "old"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 232863,
+        "new_total_tax": 215150,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_085",
+      "name": "generated_edge_case_45",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 2477500,
+        "basic_salary": 0,
+        "hra_received": 0,
+        "rent_paid": 0,
+        "is_metro": true,
+        "sec_80c": 180000,
+        "sec_80ccd_1b": 50000,
+        "sec_80d_self": 0,
+        "sec_80d_parents": 50000,
+        "is_self_senior": false,
+        "is_parents_senior": true,
+        "home_loan_interest": 200000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 421980,
+        "new_total_tax": 427180,
+        "recommended": "old"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 421980,
+        "new_total_tax": 312780,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_086",
+      "name": "generated_edge_case_46",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 2800000,
+        "basic_salary": 1260000,
+        "hra_received": 630000,
+        "rent_paid": 567000,
+        "is_metro": true,
+        "sec_80c": 50000,
+        "sec_80ccd_1b": 0,
+        "sec_80d_self": 0,
+        "sec_80d_parents": 0,
+        "is_self_senior": false,
+        "is_parents_senior": true,
+        "home_loan_interest": 0
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 509808,
+        "new_total_tax": 527800,
+        "recommended": "old"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 509808,
+        "new_total_tax": 413400,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_087",
+      "name": "generated_edge_case_47",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 3502500,
+        "basic_salary": 0,
+        "hra_received": 0,
+        "rent_paid": 0,
+        "is_metro": true,
+        "sec_80c": 180000,
+        "sec_80ccd_1b": 25000,
+        "sec_80d_self": 15000,
+        "sec_80d_parents": 0,
+        "is_self_senior": false,
+        "is_parents_senior": false,
+        "home_loan_interest": 0
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 822900,
+        "new_total_tax": 746980,
+        "recommended": "new"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 822900,
+        "new_total_tax": 632580,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_088",
+      "name": "generated_edge_case_48",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 4502500,
+        "basic_salary": 2026125,
+        "hra_received": 1013062,
+        "rent_paid": 506531,
+        "is_metro": false,
+        "sec_80c": 0,
+        "sec_80ccd_1b": 50000,
+        "sec_80d_self": 0,
+        "sec_80d_parents": 0,
+        "is_self_senior": false,
+        "is_parents_senior": false,
+        "home_loan_interest": 250000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 1021358,
+        "new_total_tax": 1058980,
+        "recommended": "old"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 1021358,
+        "new_total_tax": 944580,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_089",
+      "name": "generated_edge_case_49",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 5100000,
+        "basic_salary": 0,
+        "hra_received": 0,
+        "rent_paid": 0,
+        "is_metro": false,
+        "sec_80c": 180000,
+        "sec_80ccd_1b": 50000,
+        "sec_80d_self": 15000,
+        "sec_80d_parents": 0,
+        "is_self_senior": true,
+        "is_parents_senior": true,
+        "home_loan_interest": 250000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 1251120,
+        "new_total_tax": 1263600,
+        "recommended": "old"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 1251120,
+        "new_total_tax": 1149200,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_090",
+      "name": "generated_edge_case_50",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 7500500,
+        "basic_salary": 3375225,
+        "hra_received": 1687612,
+        "rent_paid": 1518851,
+        "is_metro": false,
+        "sec_80c": 50000,
+        "sec_80ccd_1b": 25000,
+        "sec_80d_self": 15000,
+        "sec_80d_parents": 0,
+        "is_self_senior": true,
+        "is_parents_senior": true,
+        "home_loan_interest": 120000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 1865008,
+        "new_total_tax": 2193792,
+        "recommended": "old"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 1865008,
+        "new_total_tax": 2067952,
+        "recommended": "old"
+      }
+    },
+    {
+      "case_id": "TC_091",
+      "name": "generated_edge_case_51",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 10100500,
+        "basic_salary": 0,
+        "hra_received": 0,
+        "rent_paid": 0,
+        "is_metro": false,
+        "sec_80c": 0,
+        "sec_80ccd_1b": 0,
+        "sec_80d_self": 0,
+        "sec_80d_parents": 0,
+        "is_self_senior": false,
+        "is_parents_senior": false,
+        "home_loan_interest": 120000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 3193648,
+        "new_total_tax": 3103880,
+        "recommended": "new"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 3193648,
+        "new_total_tax": 2978040,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_092",
+      "name": "generated_edge_case_52",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 15000000,
+        "basic_salary": 0,
+        "hra_received": 0,
+        "rent_paid": 0,
+        "is_metro": false,
+        "sec_80c": 150000,
+        "sec_80ccd_1b": 50000,
+        "sec_80d_self": 15000,
+        "sec_80d_parents": 20000,
+        "is_self_senior": false,
+        "is_parents_senior": false,
+        "home_loan_interest": 250000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 4983732,
+        "new_total_tax": 4984330,
+        "recommended": "old"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 4983732,
+        "new_total_tax": 4852770,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_093",
+      "name": "generated_edge_case_53",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 25002500,
+        "basic_salary": 11251125,
+        "hra_received": 5625562,
+        "rent_paid": 6750675,
+        "is_metro": false,
+        "sec_80c": 0,
+        "sec_80ccd_1b": 25000,
+        "sec_80d_self": 15000,
+        "sec_80d_parents": 20000,
+        "is_self_senior": false,
+        "is_parents_senior": false,
+        "home_loan_interest": 250000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 7151482,
+        "new_total_tax": 9318725,
+        "recommended": "old"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 7151482,
+        "new_total_tax": 9175725,
+        "recommended": "old"
+      }
+    },
+    {
+      "case_id": "TC_094",
+      "name": "generated_edge_case_54",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 55000001,
+        "basic_salary": 0,
+        "hra_received": 0,
+        "rent_paid": 0,
+        "is_metro": false,
+        "sec_80c": 180000,
+        "sec_80ccd_1b": 0,
+        "sec_80d_self": 15000,
+        "sec_80d_parents": 20000,
+        "is_self_senior": true,
+        "is_parents_senior": true,
+        "home_loan_interest": 120000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 23090309,
+        "new_total_tax": 21017750,
+        "recommended": "new"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 23090309,
+        "new_total_tax": 20874750,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_095",
+      "name": "generated_edge_case_55",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 482500,
+        "basic_salary": 217125,
+        "hra_received": 108562,
+        "rent_paid": 17370,
+        "is_metro": false,
+        "sec_80c": 0,
+        "sec_80ccd_1b": 0,
+        "sec_80d_self": 25000,
+        "sec_80d_parents": 20000,
+        "is_self_senior": false,
+        "is_parents_senior": true,
+        "home_loan_interest": 120000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 0,
+        "new_total_tax": 0,
+        "recommended": "either"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 0,
+        "new_total_tax": 0,
+        "recommended": "either"
+      }
+    },
+    {
+      "case_id": "TC_096",
+      "name": "generated_edge_case_56",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 520000,
+        "basic_salary": 0,
+        "hra_received": 0,
+        "rent_paid": 0,
+        "is_metro": false,
+        "sec_80c": 150000,
+        "sec_80ccd_1b": 0,
+        "sec_80d_self": 15000,
+        "sec_80d_parents": 20000,
+        "is_self_senior": false,
+        "is_parents_senior": true,
+        "home_loan_interest": 200000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 0,
+        "new_total_tax": 0,
+        "recommended": "either"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 0,
+        "new_total_tax": 0,
+        "recommended": "either"
+      }
+    },
+    {
+      "case_id": "TC_097",
+      "name": "generated_edge_case_57",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 553000,
+        "basic_salary": 0,
+        "hra_received": 0,
+        "rent_paid": 0,
+        "is_metro": true,
+        "sec_80c": 180000,
+        "sec_80ccd_1b": 0,
+        "sec_80d_self": 25000,
+        "sec_80d_parents": 50000,
+        "is_self_senior": false,
+        "is_parents_senior": true,
+        "home_loan_interest": 120000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 0,
+        "new_total_tax": 0,
+        "recommended": "either"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 0,
+        "new_total_tax": 0,
+        "recommended": "either"
+      }
+    },
+    {
+      "case_id": "TC_098",
+      "name": "generated_edge_case_58",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 650000,
+        "basic_salary": 292500,
+        "hra_received": 146250,
+        "rent_paid": 23400,
+        "is_metro": true,
+        "sec_80c": 50000,
+        "sec_80ccd_1b": 0,
+        "sec_80d_self": 25000,
+        "sec_80d_parents": 0,
+        "is_self_senior": false,
+        "is_parents_senior": false,
+        "home_loan_interest": 250000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 0,
+        "new_total_tax": 0,
+        "recommended": "either"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 0,
+        "new_total_tax": 0,
+        "recommended": "either"
+      }
+    },
+    {
+      "case_id": "TC_099",
+      "name": "generated_edge_case_59",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 775200,
+        "basic_salary": 348840,
+        "hra_received": 174420,
+        "rent_paid": 209304,
+        "is_metro": false,
+        "sec_80c": 150000,
+        "sec_80ccd_1b": 0,
+        "sec_80d_self": 25000,
+        "sec_80d_parents": 50000,
+        "is_self_senior": true,
+        "is_parents_senior": false,
+        "home_loan_interest": 120000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 0,
+        "new_total_tax": 208,
+        "recommended": "old"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 0,
+        "new_total_tax": 0,
+        "recommended": "either"
+      }
+    },
+    {
+      "case_id": "TC_100",
+      "name": "generated_edge_case_60",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 790500,
+        "basic_salary": 355725,
+        "hra_received": 177862,
+        "rent_paid": 28458,
+        "is_metro": false,
+        "sec_80c": 180000,
+        "sec_80ccd_1b": 25000,
+        "sec_80d_self": 25000,
+        "sec_80d_parents": 0,
+        "is_self_senior": false,
+        "is_parents_senior": false,
+        "home_loan_interest": 0
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 21424,
+        "new_total_tax": 16120,
+        "recommended": "new"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 21424,
+        "new_total_tax": 0,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_101",
+      "name": "generated_edge_case_61",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 850500,
+        "basic_salary": 382725,
+        "hra_received": 191362,
+        "rent_paid": 30618,
+        "is_metro": false,
+        "sec_80c": 180000,
+        "sec_80ccd_1b": 50000,
+        "sec_80d_self": 15000,
+        "sec_80d_parents": 0,
+        "is_self_senior": true,
+        "is_parents_senior": true,
+        "home_loan_interest": 0
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 30784,
+        "new_total_tax": 28652,
+        "recommended": "new"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 30784,
+        "new_total_tax": 0,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_102",
+      "name": "generated_edge_case_62",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 952500,
+        "basic_salary": 0,
+        "hra_received": 0,
+        "rent_paid": 0,
+        "is_metro": true,
+        "sec_80c": 180000,
+        "sec_80ccd_1b": 25000,
+        "sec_80d_self": 25000,
+        "sec_80d_parents": 20000,
+        "is_self_senior": true,
+        "is_parents_senior": false,
+        "home_loan_interest": 250000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 0,
+        "new_total_tax": 39260,
+        "recommended": "old"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 0,
+        "new_total_tax": 0,
+        "recommended": "either"
+      }
+    },
+    {
+      "case_id": "TC_103",
+      "name": "generated_edge_case_63",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 1050001,
+        "basic_salary": 0,
+        "hra_received": 0,
+        "rent_paid": 0,
+        "is_metro": false,
+        "sec_80c": 180000,
+        "sec_80ccd_1b": 25000,
+        "sec_80d_self": 25000,
+        "sec_80d_parents": 50000,
+        "is_self_senior": false,
+        "is_parents_senior": true,
+        "home_loan_interest": 120000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 40040,
+        "new_total_tax": 49400,
+        "recommended": "old"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 40040,
+        "new_total_tax": 0,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_104",
+      "name": "generated_edge_case_64",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 1150000,
+        "basic_salary": 0,
+        "hra_received": 0,
+        "rent_paid": 0,
+        "is_metro": false,
+        "sec_80c": 50000,
+        "sec_80ccd_1b": 25000,
+        "sec_80d_self": 25000,
+        "sec_80d_parents": 50000,
+        "is_self_senior": true,
+        "is_parents_senior": true,
+        "home_loan_interest": 200000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 65000,
+        "new_total_tax": 63700,
+        "recommended": "new"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 65000,
+        "new_total_tax": 0,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_105",
+      "name": "generated_edge_case_65",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 1275000,
+        "basic_salary": 0,
+        "hra_received": 0,
+        "rent_paid": 0,
+        "is_metro": false,
+        "sec_80c": 50000,
+        "sec_80ccd_1b": 25000,
+        "sec_80d_self": 0,
+        "sec_80d_parents": 20000,
+        "is_self_senior": false,
+        "is_parents_senior": true,
+        "home_loan_interest": 200000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 102440,
+        "new_total_tax": 83200,
+        "recommended": "new"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 102440,
+        "new_total_tax": 0,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_106",
+      "name": "generated_edge_case_66",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 1290000,
+        "basic_salary": 0,
+        "hra_received": 0,
+        "rent_paid": 0,
+        "is_metro": true,
+        "sec_80c": 50000,
+        "sec_80ccd_1b": 0,
+        "sec_80d_self": 0,
+        "sec_80d_parents": 50000,
+        "is_self_senior": false,
+        "is_parents_senior": true,
+        "home_loan_interest": 120000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 123240,
+        "new_total_tax": 86320,
+        "recommended": "new"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 123240,
+        "new_total_tax": 15600,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_107",
+      "name": "generated_edge_case_67",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 1352500,
+        "basic_salary": 0,
+        "hra_received": 0,
+        "rent_paid": 0,
+        "is_metro": false,
+        "sec_80c": 0,
+        "sec_80ccd_1b": 0,
+        "sec_80d_self": 15000,
+        "sec_80d_parents": 0,
+        "is_self_senior": false,
+        "is_parents_senior": false,
+        "home_loan_interest": 200000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 144300,
+        "new_total_tax": 99320,
+        "recommended": "new"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 144300,
+        "new_total_tax": 74490,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_108",
+      "name": "generated_edge_case_68",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 1460000,
+        "basic_salary": 0,
+        "hra_received": 0,
+        "rent_paid": 0,
+        "is_metro": false,
+        "sec_80c": 150000,
+        "sec_80ccd_1b": 25000,
+        "sec_80d_self": 25000,
+        "sec_80d_parents": 50000,
+        "is_self_senior": false,
+        "is_parents_senior": true,
+        "home_loan_interest": 250000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 108680,
+        "new_total_tax": 121680,
+        "recommended": "old"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 108680,
+        "new_total_tax": 91260,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_109",
+      "name": "generated_edge_case_69",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 1600500,
+        "basic_salary": 0,
+        "hra_received": 0,
+        "rent_paid": 0,
+        "is_metro": false,
+        "sec_80c": 50000,
+        "sec_80ccd_1b": 0,
+        "sec_80d_self": 25000,
+        "sec_80d_parents": 0,
+        "is_self_senior": false,
+        "is_parents_senior": false,
+        "home_loan_interest": 120000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 227916,
+        "new_total_tax": 153556,
+        "recommended": "new"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 227916,
+        "new_total_tax": 113178,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_110",
+      "name": "generated_edge_case_70",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 1850001,
+        "basic_salary": 832500,
+        "hra_received": 416250,
+        "rent_paid": 499500,
+        "is_metro": false,
+        "sec_80c": 150000,
+        "sec_80ccd_1b": 0,
+        "sec_80d_self": 0,
+        "sec_80d_parents": 20000,
+        "is_self_senior": false,
+        "is_parents_senior": true,
+        "home_loan_interest": 120000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 172224,
+        "new_total_tax": 231400,
+        "recommended": "old"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 172224,
+        "new_total_tax": 161200,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_111",
+      "name": "generated_edge_case_71",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 2100500,
+        "basic_salary": 945225,
+        "hra_received": 472612,
+        "rent_paid": 236306,
+        "is_metro": false,
+        "sec_80c": 0,
+        "sec_80ccd_1b": 0,
+        "sec_80d_self": 25000,
+        "sec_80d_parents": 20000,
+        "is_self_senior": true,
+        "is_parents_senior": false,
+        "home_loan_interest": 250000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 324080,
+        "new_total_tax": 309556,
+        "recommended": "new"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 324080,
+        "new_total_tax": 214630,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_112",
+      "name": "generated_edge_case_72",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 2475000,
+        "basic_salary": 1113750,
+        "hra_received": 556875,
+        "rent_paid": 501187,
+        "is_metro": false,
+        "sec_80c": 180000,
+        "sec_80ccd_1b": 25000,
+        "sec_80d_self": 15000,
+        "sec_80d_parents": 0,
+        "is_self_senior": false,
+        "is_parents_senior": true,
+        "home_loan_interest": 250000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 318299,
+        "new_total_tax": 426400,
+        "recommended": "old"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 318299,
+        "new_total_tax": 312000,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_113",
+      "name": "generated_edge_case_73",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 2800000,
+        "basic_salary": 1260000,
+        "hra_received": 630000,
+        "rent_paid": 756000,
+        "is_metro": false,
+        "sec_80c": 0,
+        "sec_80ccd_1b": 50000,
+        "sec_80d_self": 25000,
+        "sec_80d_parents": 50000,
+        "is_self_senior": false,
+        "is_parents_senior": false,
+        "home_loan_interest": 120000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 437112,
+        "new_total_tax": 527800,
+        "recommended": "old"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 437112,
+        "new_total_tax": 413400,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_114",
+      "name": "generated_edge_case_74",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 3510000,
+        "basic_salary": 0,
+        "hra_received": 0,
+        "rent_paid": 0,
+        "is_metro": true,
+        "sec_80c": 50000,
+        "sec_80ccd_1b": 0,
+        "sec_80d_self": 25000,
+        "sec_80d_parents": 20000,
+        "is_self_senior": true,
+        "is_parents_senior": false,
+        "home_loan_interest": 250000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 792480,
+        "new_total_tax": 749320,
+        "recommended": "new"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 792480,
+        "new_total_tax": 634920,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_115",
+      "name": "generated_edge_case_75",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 4502500,
+        "basic_salary": 0,
+        "hra_received": 0,
+        "rent_paid": 0,
+        "is_metro": false,
+        "sec_80c": 180000,
+        "sec_80ccd_1b": 25000,
+        "sec_80d_self": 25000,
+        "sec_80d_parents": 50000,
+        "is_self_senior": false,
+        "is_parents_senior": false,
+        "home_loan_interest": 120000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 1086540,
+        "new_total_tax": 1058980,
+        "recommended": "new"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 1086540,
+        "new_total_tax": 944580,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_116",
+      "name": "generated_edge_case_76",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 5090001,
+        "basic_salary": 0,
+        "hra_received": 0,
+        "rent_paid": 0,
+        "is_metro": true,
+        "sec_80c": 50000,
+        "sec_80ccd_1b": 0,
+        "sec_80d_self": 0,
+        "sec_80d_parents": 50000,
+        "is_self_senior": false,
+        "is_parents_senior": false,
+        "home_loan_interest": 0
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 1354080,
+        "new_total_tax": 1253201,
+        "recommended": "new"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 1354080,
+        "new_total_tax": 1138801,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_117",
+      "name": "generated_edge_case_77",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 7502500,
+        "basic_salary": 0,
+        "hra_received": 0,
+        "rent_paid": 0,
+        "is_metro": false,
+        "sec_80c": 150000,
+        "sec_80ccd_1b": 0,
+        "sec_80d_self": 0,
+        "sec_80d_parents": 20000,
+        "is_self_senior": true,
+        "is_parents_senior": true,
+        "home_loan_interest": 250000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 2216214,
+        "new_total_tax": 2194478,
+        "recommended": "new"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 2216214,
+        "new_total_tax": 2068638,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_118",
+      "name": "generated_edge_case_78",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 10100000,
+        "basic_salary": 4545000,
+        "hra_received": 2272500,
+        "rent_paid": 2045250,
+        "is_metro": true,
+        "sec_80c": 180000,
+        "sec_80ccd_1b": 0,
+        "sec_80d_self": 25000,
+        "sec_80d_parents": 0,
+        "is_self_senior": true,
+        "is_parents_senior": false,
+        "home_loan_interest": 200000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 2560015,
+        "new_total_tax": 3103360,
+        "recommended": "old"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 2560015,
+        "new_total_tax": 2977520,
+        "recommended": "old"
+      }
+    },
+    {
+      "case_id": "TC_119",
+      "name": "generated_edge_case_79",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 15000001,
+        "basic_salary": 6750000,
+        "hra_received": 3375000,
+        "rent_paid": 540000,
+        "is_metro": true,
+        "sec_80c": 150000,
+        "sec_80ccd_1b": 50000,
+        "sec_80d_self": 25000,
+        "sec_80d_parents": 50000,
+        "is_self_senior": false,
+        "is_parents_senior": true,
+        "home_loan_interest": 0
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 5041140,
+        "new_total_tax": 4984330,
+        "recommended": "new"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 5041140,
+        "new_total_tax": 4852770,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_120",
+      "name": "generated_edge_case_80",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 25002500,
+        "basic_salary": 0,
+        "hra_received": 0,
+        "rent_paid": 0,
+        "is_metro": false,
+        "sec_80c": 150000,
+        "sec_80ccd_1b": 50000,
+        "sec_80d_self": 25000,
+        "sec_80d_parents": 20000,
+        "is_self_senior": false,
+        "is_parents_senior": false,
+        "home_loan_interest": 0
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 9392175,
+        "new_total_tax": 9318725,
+        "recommended": "new"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 9392175,
+        "new_total_tax": 9175725,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_121",
+      "name": "generated_edge_case_81",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 55002500,
+        "basic_salary": 0,
+        "hra_received": 0,
+        "rent_paid": 0,
+        "is_metro": false,
+        "sec_80c": 0,
+        "sec_80ccd_1b": 0,
+        "sec_80d_self": 0,
+        "sec_80d_parents": 50000,
+        "is_self_senior": true,
+        "is_parents_senior": false,
+        "home_loan_interest": 200000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 23125573,
+        "new_total_tax": 21018725,
+        "recommended": "new"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 23125573,
+        "new_total_tax": 20875725,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_122",
+      "name": "generated_edge_case_82",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 490000,
+        "basic_salary": 220500,
+        "hra_received": 110250,
+        "rent_paid": 55125,
+        "is_metro": false,
+        "sec_80c": 180000,
+        "sec_80ccd_1b": 25000,
+        "sec_80d_self": 0,
+        "sec_80d_parents": 50000,
+        "is_self_senior": false,
+        "is_parents_senior": true,
+        "home_loan_interest": 0
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 0,
+        "new_total_tax": 0,
+        "recommended": "either"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 0,
+        "new_total_tax": 0,
+        "recommended": "either"
+      }
+    },
+    {
+      "case_id": "TC_123",
+      "name": "generated_edge_case_83",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 522500,
+        "basic_salary": 0,
+        "hra_received": 0,
+        "rent_paid": 0,
+        "is_metro": false,
+        "sec_80c": 150000,
+        "sec_80ccd_1b": 25000,
+        "sec_80d_self": 25000,
+        "sec_80d_parents": 0,
+        "is_self_senior": false,
+        "is_parents_senior": true,
+        "home_loan_interest": 250000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 0,
+        "new_total_tax": 0,
+        "recommended": "either"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 0,
+        "new_total_tax": 0,
+        "recommended": "either"
+      }
+    },
+    {
+      "case_id": "TC_124",
+      "name": "generated_edge_case_84",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 553000,
+        "basic_salary": 0,
+        "hra_received": 0,
+        "rent_paid": 0,
+        "is_metro": false,
+        "sec_80c": 0,
+        "sec_80ccd_1b": 25000,
+        "sec_80d_self": 0,
+        "sec_80d_parents": 20000,
+        "is_self_senior": false,
+        "is_parents_senior": true,
+        "home_loan_interest": 0
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 0,
+        "new_total_tax": 0,
+        "recommended": "either"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 0,
+        "new_total_tax": 0,
+        "recommended": "either"
+      }
+    },
+    {
+      "case_id": "TC_125",
+      "name": "generated_edge_case_85",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 652500,
+        "basic_salary": 293625,
+        "hra_received": 146812,
+        "rent_paid": 176175,
+        "is_metro": false,
+        "sec_80c": 0,
+        "sec_80ccd_1b": 0,
+        "sec_80d_self": 25000,
+        "sec_80d_parents": 20000,
+        "is_self_senior": true,
+        "is_parents_senior": true,
+        "home_loan_interest": 250000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 0,
+        "new_total_tax": 0,
+        "recommended": "either"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 0,
+        "new_total_tax": 0,
+        "recommended": "either"
+      }
+    },
+    {
+      "case_id": "TC_126",
+      "name": "generated_edge_case_86",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 775200,
+        "basic_salary": 348840,
+        "hra_received": 174420,
+        "rent_paid": 156978,
+        "is_metro": true,
+        "sec_80c": 150000,
+        "sec_80ccd_1b": 25000,
+        "sec_80d_self": 25000,
+        "sec_80d_parents": 20000,
+        "is_self_senior": false,
+        "is_parents_senior": false,
+        "home_loan_interest": 120000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 0,
+        "new_total_tax": 208,
+        "recommended": "old"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 0,
+        "new_total_tax": 0,
+        "recommended": "either"
+      }
+    },
+    {
+      "case_id": "TC_127",
+      "name": "generated_edge_case_87",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 790001,
+        "basic_salary": 0,
+        "hra_received": 0,
+        "rent_paid": 0,
+        "is_metro": true,
+        "sec_80c": 180000,
+        "sec_80ccd_1b": 0,
+        "sec_80d_self": 0,
+        "sec_80d_parents": 0,
+        "is_self_senior": false,
+        "is_parents_senior": false,
+        "home_loan_interest": 120000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 0,
+        "new_total_tax": 15601,
+        "recommended": "old"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 0,
+        "new_total_tax": 0,
+        "recommended": "either"
+      }
+    },
+    {
+      "case_id": "TC_128",
+      "name": "generated_edge_case_88",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 852500,
+        "basic_salary": 0,
+        "hra_received": 0,
+        "rent_paid": 0,
+        "is_metro": false,
+        "sec_80c": 180000,
+        "sec_80ccd_1b": 25000,
+        "sec_80d_self": 15000,
+        "sec_80d_parents": 0,
+        "is_self_senior": false,
+        "is_parents_senior": false,
+        "home_loan_interest": 250000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 0,
+        "new_total_tax": 28860,
+        "recommended": "old"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 0,
+        "new_total_tax": 0,
+        "recommended": "either"
+      }
+    },
+    {
+      "case_id": "TC_129",
+      "name": "generated_edge_case_89",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 950001,
+        "basic_salary": 427500,
+        "hra_received": 213750,
+        "rent_paid": 34200,
+        "is_metro": false,
+        "sec_80c": 180000,
+        "sec_80ccd_1b": 25000,
+        "sec_80d_self": 25000,
+        "sec_80d_parents": 20000,
+        "is_self_senior": false,
+        "is_parents_senior": true,
+        "home_loan_interest": 200000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 0,
+        "new_total_tax": 39000,
+        "recommended": "old"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 0,
+        "new_total_tax": 0,
+        "recommended": "either"
+      }
+    },
+    {
+      "case_id": "TC_130",
+      "name": "generated_edge_case_90",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 1060000,
+        "basic_salary": 0,
+        "hra_received": 0,
+        "rent_paid": 0,
+        "is_metro": true,
+        "sec_80c": 180000,
+        "sec_80ccd_1b": 50000,
+        "sec_80d_self": 15000,
+        "sec_80d_parents": 20000,
+        "is_self_senior": false,
+        "is_parents_senior": true,
+        "home_loan_interest": 250000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 28600,
+        "new_total_tax": 50440,
+        "recommended": "old"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 28600,
+        "new_total_tax": 0,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_131",
+      "name": "generated_edge_case_91",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 1150500,
+        "basic_salary": 517725,
+        "hra_received": 258862,
+        "rent_paid": 129431,
+        "is_metro": false,
+        "sec_80c": 50000,
+        "sec_80ccd_1b": 25000,
+        "sec_80d_self": 0,
+        "sec_80d_parents": 20000,
+        "is_self_senior": true,
+        "is_parents_senior": true,
+        "home_loan_interest": 250000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 60391,
+        "new_total_tax": 63778,
+        "recommended": "old"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 60391,
+        "new_total_tax": 0,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_132",
+      "name": "generated_edge_case_92",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 1277500,
+        "basic_salary": 574875,
+        "hra_received": 287437,
+        "rent_paid": 344925,
+        "is_metro": true,
+        "sec_80c": 50000,
+        "sec_80ccd_1b": 50000,
+        "sec_80d_self": 25000,
+        "sec_80d_parents": 20000,
+        "is_self_senior": false,
+        "is_parents_senior": true,
+        "home_loan_interest": 0
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 74373,
+        "new_total_tax": 83720,
+        "recommended": "old"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 74373,
+        "new_total_tax": 2600,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_133",
+      "name": "generated_edge_case_93",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 1290000,
+        "basic_salary": 0,
+        "hra_received": 0,
+        "rent_paid": 0,
+        "is_metro": true,
+        "sec_80c": 50000,
+        "sec_80ccd_1b": 25000,
+        "sec_80d_self": 25000,
+        "sec_80d_parents": 0,
+        "is_self_senior": false,
+        "is_parents_senior": true,
+        "home_loan_interest": 200000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 104520,
+        "new_total_tax": 86320,
+        "recommended": "new"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 104520,
+        "new_total_tax": 15600,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_134",
+      "name": "generated_edge_case_94",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 1350500,
+        "basic_salary": 0,
+        "hra_received": 0,
+        "rent_paid": 0,
+        "is_metro": true,
+        "sec_80c": 150000,
+        "sec_80ccd_1b": 50000,
+        "sec_80d_self": 25000,
+        "sec_80d_parents": 20000,
+        "is_self_senior": false,
+        "is_parents_senior": true,
+        "home_loan_interest": 0
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 134316,
+        "new_total_tax": 98904,
+        "recommended": "new"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 134316,
+        "new_total_tax": 74178,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_135",
+      "name": "generated_edge_case_95",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 1460000,
+        "basic_salary": 657000,
+        "hra_received": 328500,
+        "rent_paid": 164250,
+        "is_metro": false,
+        "sec_80c": 50000,
+        "sec_80ccd_1b": 50000,
+        "sec_80d_self": 0,
+        "sec_80d_parents": 20000,
+        "is_self_senior": false,
+        "is_parents_senior": false,
+        "home_loan_interest": 250000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 115222,
+        "new_total_tax": 121680,
+        "recommended": "old"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 115222,
+        "new_total_tax": 91260,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_136",
+      "name": "generated_edge_case_96",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 1600001,
+        "basic_salary": 0,
+        "hra_received": 0,
+        "rent_paid": 0,
+        "is_metro": true,
+        "sec_80c": 0,
+        "sec_80ccd_1b": 25000,
+        "sec_80d_self": 0,
+        "sec_80d_parents": 20000,
+        "is_self_senior": false,
+        "is_parents_senior": true,
+        "home_loan_interest": 250000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 212160,
+        "new_total_tax": 153400,
+        "recommended": "new"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 212160,
+        "new_total_tax": 113100,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_137",
+      "name": "generated_edge_case_97",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 1850001,
+        "basic_salary": 832500,
+        "hra_received": 416250,
+        "rent_paid": 499500,
+        "is_metro": true,
+        "sec_80c": 50000,
+        "sec_80ccd_1b": 0,
+        "sec_80d_self": 0,
+        "sec_80d_parents": 50000,
+        "is_self_senior": false,
+        "is_parents_senior": false,
+        "home_loan_interest": 250000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 150930,
+        "new_total_tax": 231400,
+        "recommended": "old"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 150930,
+        "new_total_tax": 161200,
+        "recommended": "old"
+      }
+    },
+    {
+      "case_id": "TC_138",
+      "name": "generated_edge_case_98",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 2110000,
+        "basic_salary": 949500,
+        "hra_received": 474750,
+        "rent_paid": 237375,
+        "is_metro": false,
+        "sec_80c": 150000,
+        "sec_80ccd_1b": 25000,
+        "sec_80d_self": 15000,
+        "sec_80d_parents": 50000,
+        "is_self_senior": false,
+        "is_parents_senior": true,
+        "home_loan_interest": 200000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 266003,
+        "new_total_tax": 312520,
+        "recommended": "old"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 266003,
+        "new_total_tax": 217100,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_139",
+      "name": "generated_edge_case_99",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 2485000,
+        "basic_salary": 1118250,
+        "hra_received": 559125,
+        "rent_paid": 89460,
+        "is_metro": false,
+        "sec_80c": 150000,
+        "sec_80ccd_1b": 50000,
+        "sec_80d_self": 15000,
+        "sec_80d_parents": 50000,
+        "is_self_senior": false,
+        "is_parents_senior": true,
+        "home_loan_interest": 250000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 419640,
+        "new_total_tax": 429520,
+        "recommended": "old"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 419640,
+        "new_total_tax": 315120,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_140",
+      "name": "generated_edge_case_100",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 2800500,
+        "basic_salary": 1260225,
+        "hra_received": 630112,
+        "rent_paid": 756135,
+        "is_metro": false,
+        "sec_80c": 0,
+        "sec_80ccd_1b": 0,
+        "sec_80d_self": 15000,
+        "sec_80d_parents": 50000,
+        "is_self_senior": false,
+        "is_parents_senior": true,
+        "home_loan_interest": 200000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 423200,
+        "new_total_tax": 527956,
+        "recommended": "old"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 423200,
+        "new_total_tax": 413556,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_141",
+      "name": "generated_edge_case_101",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 3500000,
+        "basic_salary": 0,
+        "hra_received": 0,
+        "rent_paid": 0,
+        "is_metro": false,
+        "sec_80c": 0,
+        "sec_80ccd_1b": 50000,
+        "sec_80d_self": 25000,
+        "sec_80d_parents": 50000,
+        "is_self_senior": false,
+        "is_parents_senior": true,
+        "home_loan_interest": 200000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 780000,
+        "new_total_tax": 746200,
+        "recommended": "new"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 780000,
+        "new_total_tax": 631800,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_142",
+      "name": "generated_edge_case_102",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 4500001,
+        "basic_salary": 0,
+        "hra_received": 0,
+        "rent_paid": 0,
+        "is_metro": true,
+        "sec_80c": 50000,
+        "sec_80ccd_1b": 50000,
+        "sec_80d_self": 15000,
+        "sec_80d_parents": 50000,
+        "is_self_senior": true,
+        "is_parents_senior": false,
+        "home_loan_interest": 0
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 1149720,
+        "new_total_tax": 1058200,
+        "recommended": "new"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 1149720,
+        "new_total_tax": 943800,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_143",
+      "name": "generated_edge_case_103",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 5090000,
+        "basic_salary": 0,
+        "hra_received": 0,
+        "rent_paid": 0,
+        "is_metro": false,
+        "sec_80c": 0,
+        "sec_80ccd_1b": 50000,
+        "sec_80d_self": 15000,
+        "sec_80d_parents": 50000,
+        "is_self_senior": false,
+        "is_parents_senior": false,
+        "home_loan_interest": 200000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 1287000,
+        "new_total_tax": 1253200,
+        "recommended": "new"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 1287000,
+        "new_total_tax": 1138800,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_144",
+      "name": "generated_edge_case_104",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 7500500,
+        "basic_salary": 0,
+        "hra_received": 0,
+        "rent_paid": 0,
+        "is_metro": true,
+        "sec_80c": 50000,
+        "sec_80ccd_1b": 0,
+        "sec_80d_self": 25000,
+        "sec_80d_parents": 20000,
+        "is_self_senior": true,
+        "is_parents_senior": true,
+        "home_loan_interest": 120000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 2268724,
+        "new_total_tax": 2193792,
+        "recommended": "new"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 2268724,
+        "new_total_tax": 2067952,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_145",
+      "name": "generated_edge_case_105",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 10100500,
+        "basic_salary": 0,
+        "hra_received": 0,
+        "rent_paid": 0,
+        "is_metro": false,
+        "sec_80c": 150000,
+        "sec_80ccd_1b": 0,
+        "sec_80d_self": 15000,
+        "sec_80d_parents": 0,
+        "is_self_senior": false,
+        "is_parents_senior": false,
+        "home_loan_interest": 250000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 3109564,
+        "new_total_tax": 3103880,
+        "recommended": "new"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 3109564,
+        "new_total_tax": 2978040,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_146",
+      "name": "generated_edge_case_106",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 15010000,
+        "basic_salary": 0,
+        "hra_received": 0,
+        "rent_paid": 0,
+        "is_metro": true,
+        "sec_80c": 180000,
+        "sec_80ccd_1b": 0,
+        "sec_80d_self": 15000,
+        "sec_80d_parents": 50000,
+        "is_self_senior": false,
+        "is_parents_senior": true,
+        "home_loan_interest": 200000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 4994496,
+        "new_total_tax": 4987918,
+        "recommended": "new"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 4994496,
+        "new_total_tax": 4856358,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_147",
+      "name": "generated_edge_case_107",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 25000500,
+        "basic_salary": 0,
+        "hra_received": 0,
+        "rent_paid": 0,
+        "is_metro": false,
+        "sec_80c": 0,
+        "sec_80ccd_1b": 50000,
+        "sec_80d_self": 0,
+        "sec_80d_parents": 20000,
+        "is_self_senior": false,
+        "is_parents_senior": true,
+        "home_loan_interest": 120000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 9412845,
+        "new_total_tax": 9317945,
+        "recommended": "new"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 9412845,
+        "new_total_tax": 9174945,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_148",
+      "name": "generated_edge_case_108",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 55000000,
+        "basic_salary": 0,
+        "hra_received": 0,
+        "rent_paid": 0,
+        "is_metro": false,
+        "sec_80c": 180000,
+        "sec_80ccd_1b": 0,
+        "sec_80d_self": 0,
+        "sec_80d_parents": 0,
+        "is_self_senior": false,
+        "is_parents_senior": true,
+        "home_loan_interest": 250000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 23071074,
+        "new_total_tax": 21017750,
+        "recommended": "new"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 23071074,
+        "new_total_tax": 20874750,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_149",
+      "name": "generated_edge_case_109",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 480000,
+        "basic_salary": 216000,
+        "hra_received": 108000,
+        "rent_paid": 54000,
+        "is_metro": true,
+        "sec_80c": 180000,
+        "sec_80ccd_1b": 25000,
+        "sec_80d_self": 15000,
+        "sec_80d_parents": 50000,
+        "is_self_senior": true,
+        "is_parents_senior": true,
+        "home_loan_interest": 120000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 0,
+        "new_total_tax": 0,
+        "recommended": "either"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 0,
+        "new_total_tax": 0,
+        "recommended": "either"
+      }
+    },
+    {
+      "case_id": "TC_150",
+      "name": "generated_edge_case_110",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 522500,
+        "basic_salary": 235125,
+        "hra_received": 117562,
+        "rent_paid": 141075,
+        "is_metro": false,
+        "sec_80c": 150000,
+        "sec_80ccd_1b": 0,
+        "sec_80d_self": 25000,
+        "sec_80d_parents": 20000,
+        "is_self_senior": false,
+        "is_parents_senior": true,
+        "home_loan_interest": 250000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 0,
+        "new_total_tax": 0,
+        "recommended": "either"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 0,
+        "new_total_tax": 0,
+        "recommended": "either"
+      }
+    },
+    {
+      "case_id": "TC_151",
+      "name": "generated_edge_case_111",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 550501,
+        "basic_salary": 0,
+        "hra_received": 0,
+        "rent_paid": 0,
+        "is_metro": true,
+        "sec_80c": 150000,
+        "sec_80ccd_1b": 50000,
+        "sec_80d_self": 25000,
+        "sec_80d_parents": 20000,
+        "is_self_senior": false,
+        "is_parents_senior": true,
+        "home_loan_interest": 200000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 0,
+        "new_total_tax": 0,
+        "recommended": "either"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 0,
+        "new_total_tax": 0,
+        "recommended": "either"
+      }
+    },
+    {
+      "case_id": "TC_152",
+      "name": "generated_edge_case_112",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 650001,
+        "basic_salary": 292500,
+        "hra_received": 146250,
+        "rent_paid": 175500,
+        "is_metro": true,
+        "sec_80c": 50000,
+        "sec_80ccd_1b": 50000,
+        "sec_80d_self": 25000,
+        "sec_80d_parents": 50000,
+        "is_self_senior": false,
+        "is_parents_senior": false,
+        "home_loan_interest": 200000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 0,
+        "new_total_tax": 0,
+        "recommended": "either"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 0,
+        "new_total_tax": 0,
+        "recommended": "either"
+      }
+    },
+    {
+      "case_id": "TC_153",
+      "name": "generated_edge_case_113",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 775201,
+        "basic_salary": 348840,
+        "hra_received": 174420,
+        "rent_paid": 87210,
+        "is_metro": true,
+        "sec_80c": 50000,
+        "sec_80ccd_1b": 50000,
+        "sec_80d_self": 0,
+        "sec_80d_parents": 0,
+        "is_self_senior": false,
+        "is_parents_senior": false,
+        "home_loan_interest": 0
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 28158,
+        "new_total_tax": 209,
+        "recommended": "new"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 28158,
+        "new_total_tax": 0,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_154",
+      "name": "generated_edge_case_114",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 790500,
+        "basic_salary": 355725,
+        "hra_received": 177862,
+        "rent_paid": 88931,
+        "is_metro": false,
+        "sec_80c": 50000,
+        "sec_80ccd_1b": 0,
+        "sec_80d_self": 25000,
+        "sec_80d_parents": 0,
+        "is_self_senior": false,
+        "is_parents_senior": false,
+        "home_loan_interest": 200000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 0,
+        "new_total_tax": 16120,
+        "recommended": "old"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 0,
+        "new_total_tax": 0,
+        "recommended": "either"
+      }
+    },
+    {
+      "case_id": "TC_155",
+      "name": "generated_edge_case_115",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 850001,
+        "basic_salary": 0,
+        "hra_received": 0,
+        "rent_paid": 0,
+        "is_metro": true,
+        "sec_80c": 50000,
+        "sec_80ccd_1b": 25000,
+        "sec_80d_self": 0,
+        "sec_80d_parents": 0,
+        "is_self_senior": true,
+        "is_parents_senior": true,
+        "home_loan_interest": 0
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 59800,
+        "new_total_tax": 28600,
+        "recommended": "new"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 59800,
+        "new_total_tax": 0,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_156",
+      "name": "generated_edge_case_116",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 950000,
+        "basic_salary": 0,
+        "hra_received": 0,
+        "rent_paid": 0,
+        "is_metro": false,
+        "sec_80c": 150000,
+        "sec_80ccd_1b": 50000,
+        "sec_80d_self": 25000,
+        "sec_80d_parents": 0,
+        "is_self_senior": false,
+        "is_parents_senior": false,
+        "home_loan_interest": 0
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 49400,
+        "new_total_tax": 39000,
+        "recommended": "new"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 49400,
+        "new_total_tax": 0,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_157",
+      "name": "generated_edge_case_117",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 1060000,
+        "basic_salary": 0,
+        "hra_received": 0,
+        "rent_paid": 0,
+        "is_metro": false,
+        "sec_80c": 0,
+        "sec_80ccd_1b": 0,
+        "sec_80d_self": 15000,
+        "sec_80d_parents": 20000,
+        "is_self_senior": false,
+        "is_parents_senior": false,
+        "home_loan_interest": 250000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 70200,
+        "new_total_tax": 50440,
+        "recommended": "new"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 70200,
+        "new_total_tax": 0,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_158",
+      "name": "generated_edge_case_118",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 1152500,
+        "basic_salary": 518625,
+        "hra_received": 259312,
+        "rent_paid": 41490,
+        "is_metro": false,
+        "sec_80c": 50000,
+        "sec_80ccd_1b": 0,
+        "sec_80d_self": 0,
+        "sec_80d_parents": 20000,
+        "is_self_senior": true,
+        "is_parents_senior": true,
+        "home_loan_interest": 250000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 82160,
+        "new_total_tax": 64090,
+        "recommended": "new"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 82160,
+        "new_total_tax": 0,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_159",
+      "name": "generated_edge_case_119",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 1285000,
+        "basic_salary": 0,
+        "hra_received": 0,
+        "rent_paid": 0,
+        "is_metro": false,
+        "sec_80c": 180000,
+        "sec_80ccd_1b": 0,
+        "sec_80d_self": 25000,
+        "sec_80d_parents": 0,
+        "is_self_senior": true,
+        "is_parents_senior": false,
+        "home_loan_interest": 250000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 87880,
+        "new_total_tax": 85280,
+        "recommended": "new"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 87880,
+        "new_total_tax": 10400,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_160",
+      "name": "generated_edge_case_120",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 1282500,
+        "basic_salary": 577125,
+        "hra_received": 288562,
+        "rent_paid": 346275,
+        "is_metro": false,
+        "sec_80c": 180000,
+        "sec_80ccd_1b": 25000,
+        "sec_80d_self": 15000,
+        "sec_80d_parents": 50000,
+        "is_self_senior": false,
+        "is_parents_senior": true,
+        "home_loan_interest": 250000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 25823,
+        "new_total_tax": 84760,
+        "recommended": "old"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 25823,
+        "new_total_tax": 7800,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_161",
+      "name": "generated_edge_case_121",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 1350500,
+        "basic_salary": 0,
+        "hra_received": 0,
+        "rent_paid": 0,
+        "is_metro": false,
+        "sec_80c": 50000,
+        "sec_80ccd_1b": 50000,
+        "sec_80d_self": 15000,
+        "sec_80d_parents": 0,
+        "is_self_senior": false,
+        "is_parents_senior": false,
+        "home_loan_interest": 0
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 174876,
+        "new_total_tax": 98904,
+        "recommended": "new"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 174876,
+        "new_total_tax": 74178,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_162",
+      "name": "generated_edge_case_122",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 1452500,
+        "basic_salary": 653625,
+        "hra_received": 326812,
+        "rent_paid": 294131,
+        "is_metro": true,
+        "sec_80c": 0,
+        "sec_80ccd_1b": 50000,
+        "sec_80d_self": 25000,
+        "sec_80d_parents": 50000,
+        "is_self_senior": false,
+        "is_parents_senior": false,
+        "home_loan_interest": 250000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 90736,
+        "new_total_tax": 120120,
+        "recommended": "old"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 90736,
+        "new_total_tax": 90090,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_163",
+      "name": "generated_edge_case_123",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 1600500,
+        "basic_salary": 0,
+        "hra_received": 0,
+        "rent_paid": 0,
+        "is_metro": true,
+        "sec_80c": 150000,
+        "sec_80ccd_1b": 50000,
+        "sec_80d_self": 15000,
+        "sec_80d_parents": 20000,
+        "is_self_senior": false,
+        "is_parents_senior": false,
+        "home_loan_interest": 120000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 177996,
+        "new_total_tax": 153556,
+        "recommended": "new"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 177996,
+        "new_total_tax": 113178,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_164",
+      "name": "generated_edge_case_124",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 1852500,
+        "basic_salary": 833625,
+        "hra_received": 416812,
+        "rent_paid": 66690,
+        "is_metro": false,
+        "sec_80c": 150000,
+        "sec_80ccd_1b": 0,
+        "sec_80d_self": 15000,
+        "sec_80d_parents": 50000,
+        "is_self_senior": false,
+        "is_parents_senior": true,
+        "home_loan_interest": 0
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 300300,
+        "new_total_tax": 232180,
+        "recommended": "new"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 300300,
+        "new_total_tax": 161720,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_165",
+      "name": "generated_edge_case_125",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 2110000,
+        "basic_salary": 0,
+        "hra_received": 0,
+        "rent_paid": 0,
+        "is_metro": true,
+        "sec_80c": 50000,
+        "sec_80ccd_1b": 25000,
+        "sec_80d_self": 25000,
+        "sec_80d_parents": 20000,
+        "is_self_senior": false,
+        "is_parents_senior": true,
+        "home_loan_interest": 0
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 410280,
+        "new_total_tax": 312520,
+        "recommended": "new"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 410280,
+        "new_total_tax": 217100,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_166",
+      "name": "generated_edge_case_126",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 2475001,
+        "basic_salary": 1113750,
+        "hra_received": 556875,
+        "rent_paid": 668250,
+        "is_metro": true,
+        "sec_80c": 50000,
+        "sec_80ccd_1b": 50000,
+        "sec_80d_self": 25000,
+        "sec_80d_parents": 0,
+        "is_self_senior": false,
+        "is_parents_senior": false,
+        "home_loan_interest": 250000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 286455,
+        "new_total_tax": 426400,
+        "recommended": "old"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 286455,
+        "new_total_tax": 312000,
+        "recommended": "old"
+      }
+    },
+    {
+      "case_id": "TC_167",
+      "name": "generated_edge_case_127",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 2802500,
+        "basic_salary": 0,
+        "hra_received": 0,
+        "rent_paid": 0,
+        "is_metro": false,
+        "sec_80c": 50000,
+        "sec_80ccd_1b": 25000,
+        "sec_80d_self": 15000,
+        "sec_80d_parents": 50000,
+        "is_self_senior": false,
+        "is_parents_senior": false,
+        "home_loan_interest": 0
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 627900,
+        "new_total_tax": 528580,
+        "recommended": "new"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 627900,
+        "new_total_tax": 414180,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_168",
+      "name": "generated_edge_case_128",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 3500001,
+        "basic_salary": 1575000,
+        "hra_received": 787500,
+        "rent_paid": 126000,
+        "is_metro": true,
+        "sec_80c": 150000,
+        "sec_80ccd_1b": 25000,
+        "sec_80d_self": 25000,
+        "sec_80d_parents": 20000,
+        "is_self_senior": false,
+        "is_parents_senior": true,
+        "home_loan_interest": 250000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 750360,
+        "new_total_tax": 746200,
+        "recommended": "new"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 750360,
+        "new_total_tax": 631800,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_169",
+      "name": "generated_edge_case_129",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 4500500,
+        "basic_salary": 2025225,
+        "hra_received": 1012612,
+        "rent_paid": 162018,
+        "is_metro": false,
+        "sec_80c": 180000,
+        "sec_80ccd_1b": 0,
+        "sec_80d_self": 15000,
+        "sec_80d_parents": 50000,
+        "is_self_senior": true,
+        "is_parents_senior": true,
+        "home_loan_interest": 200000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 1064076,
+        "new_total_tax": 1058356,
+        "recommended": "new"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 1064076,
+        "new_total_tax": 943956,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_170",
+      "name": "generated_edge_case_130",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 5090000,
+        "basic_salary": 2290500,
+        "hra_received": 1145250,
+        "rent_paid": 1374300,
+        "is_metro": true,
+        "sec_80c": 0,
+        "sec_80ccd_1b": 0,
+        "sec_80d_self": 15000,
+        "sec_80d_parents": 0,
+        "is_self_senior": false,
+        "is_parents_senior": true,
+        "home_loan_interest": 200000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 953082,
+        "new_total_tax": 1253200,
+        "recommended": "old"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 953082,
+        "new_total_tax": 1138800,
+        "recommended": "old"
+      }
+    },
+    {
+      "case_id": "TC_171",
+      "name": "generated_edge_case_131",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 7500500,
+        "basic_salary": 3375225,
+        "hra_received": 1687612,
+        "rent_paid": 270018,
+        "is_metro": false,
+        "sec_80c": 180000,
+        "sec_80ccd_1b": 0,
+        "sec_80d_self": 0,
+        "sec_80d_parents": 20000,
+        "is_self_senior": true,
+        "is_parents_senior": false,
+        "home_loan_interest": 200000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 2215528,
+        "new_total_tax": 2193792,
+        "recommended": "new"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 2215528,
+        "new_total_tax": 2067952,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_172",
+      "name": "generated_edge_case_132",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 10100000,
+        "basic_salary": 0,
+        "hra_received": 0,
+        "rent_paid": 0,
+        "is_metro": true,
+        "sec_80c": 180000,
+        "sec_80ccd_1b": 0,
+        "sec_80d_self": 15000,
+        "sec_80d_parents": 0,
+        "is_self_senior": false,
+        "is_parents_senior": true,
+        "home_loan_interest": 250000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 3109392,
+        "new_total_tax": 3103360,
+        "recommended": "new"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 3109392,
+        "new_total_tax": 2977520,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_173",
+      "name": "generated_edge_case_133",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 15002500,
+        "basic_salary": 0,
+        "hra_received": 0,
+        "rent_paid": 0,
+        "is_metro": true,
+        "sec_80c": 180000,
+        "sec_80ccd_1b": 0,
+        "sec_80d_self": 15000,
+        "sec_80d_parents": 0,
+        "is_self_senior": true,
+        "is_parents_senior": true,
+        "home_loan_interest": 200000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 5009745,
+        "new_total_tax": 4985227,
+        "recommended": "new"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 5009745,
+        "new_total_tax": 4853667,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_174",
+      "name": "generated_edge_case_134",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 25000000,
+        "basic_salary": 0,
+        "hra_received": 0,
+        "rent_paid": 0,
+        "is_metro": true,
+        "sec_80c": 50000,
+        "sec_80ccd_1b": 25000,
+        "sec_80d_self": 25000,
+        "sec_80d_parents": 20000,
+        "is_self_senior": true,
+        "is_parents_senior": false,
+        "home_loan_interest": 250000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 9361950,
+        "new_total_tax": 9317750,
+        "recommended": "new"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 9361950,
+        "new_total_tax": 9174750,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_175",
+      "name": "generated_edge_case_135",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 55000500,
+        "basic_salary": 0,
+        "hra_received": 0,
+        "rent_paid": 0,
+        "is_metro": true,
+        "sec_80c": 150000,
+        "sec_80ccd_1b": 0,
+        "sec_80d_self": 0,
+        "sec_80d_parents": 50000,
+        "is_self_senior": true,
+        "is_parents_senior": false,
+        "home_loan_interest": 120000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 23094797,
+        "new_total_tax": 21017945,
+        "recommended": "new"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 23094797,
+        "new_total_tax": 20874945,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_176",
+      "name": "generated_edge_case_136",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 480500,
+        "basic_salary": 0,
+        "hra_received": 0,
+        "rent_paid": 0,
+        "is_metro": true,
+        "sec_80c": 50000,
+        "sec_80ccd_1b": 0,
+        "sec_80d_self": 0,
+        "sec_80d_parents": 20000,
+        "is_self_senior": false,
+        "is_parents_senior": false,
+        "home_loan_interest": 120000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 0,
+        "new_total_tax": 0,
+        "recommended": "either"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 0,
+        "new_total_tax": 0,
+        "recommended": "either"
+      }
+    },
+    {
+      "case_id": "TC_177",
+      "name": "generated_edge_case_137",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 520000,
+        "basic_salary": 234000,
+        "hra_received": 117000,
+        "rent_paid": 140400,
+        "is_metro": false,
+        "sec_80c": 180000,
+        "sec_80ccd_1b": 50000,
+        "sec_80d_self": 25000,
+        "sec_80d_parents": 50000,
+        "is_self_senior": true,
+        "is_parents_senior": true,
+        "home_loan_interest": 200000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 0,
+        "new_total_tax": 0,
+        "recommended": "either"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 0,
+        "new_total_tax": 0,
+        "recommended": "either"
+      }
+    },
+    {
+      "case_id": "TC_178",
+      "name": "generated_edge_case_138",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 550501,
+        "basic_salary": 0,
+        "hra_received": 0,
+        "rent_paid": 0,
+        "is_metro": true,
+        "sec_80c": 180000,
+        "sec_80ccd_1b": 25000,
+        "sec_80d_self": 25000,
+        "sec_80d_parents": 20000,
+        "is_self_senior": false,
+        "is_parents_senior": false,
+        "home_loan_interest": 200000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 0,
+        "new_total_tax": 0,
+        "recommended": "either"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 0,
+        "new_total_tax": 0,
+        "recommended": "either"
+      }
+    },
+    {
+      "case_id": "TC_179",
+      "name": "generated_edge_case_139",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 660000,
+        "basic_salary": 297000,
+        "hra_received": 148500,
+        "rent_paid": 133650,
+        "is_metro": false,
+        "sec_80c": 180000,
+        "sec_80ccd_1b": 0,
+        "sec_80d_self": 0,
+        "sec_80d_parents": 20000,
+        "is_self_senior": false,
+        "is_parents_senior": false,
+        "home_loan_interest": 0
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 0,
+        "new_total_tax": 0,
+        "recommended": "either"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 0,
+        "new_total_tax": 0,
+        "recommended": "either"
+      }
+    },
+    {
+      "case_id": "TC_180",
+      "name": "generated_edge_case_140",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 785200,
+        "basic_salary": 0,
+        "hra_received": 0,
+        "rent_paid": 0,
+        "is_metro": false,
+        "sec_80c": 0,
+        "sec_80ccd_1b": 25000,
+        "sec_80d_self": 25000,
+        "sec_80d_parents": 50000,
+        "is_self_senior": false,
+        "is_parents_senior": true,
+        "home_loan_interest": 250000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 0,
+        "new_total_tax": 10608,
+        "recommended": "old"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 0,
+        "new_total_tax": 0,
+        "recommended": "either"
+      }
+    },
+    {
+      "case_id": "TC_181",
+      "name": "generated_edge_case_141",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 800000,
+        "basic_salary": 360000,
+        "hra_received": 180000,
+        "rent_paid": 28800,
+        "is_metro": false,
+        "sec_80c": 0,
+        "sec_80ccd_1b": 25000,
+        "sec_80d_self": 25000,
+        "sec_80d_parents": 0,
+        "is_self_senior": true,
+        "is_parents_senior": false,
+        "home_loan_interest": 0
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 54600,
+        "new_total_tax": 23400,
+        "recommended": "new"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 54600,
+        "new_total_tax": 0,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_182",
+      "name": "generated_edge_case_142",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 850001,
+        "basic_salary": 0,
+        "hra_received": 0,
+        "rent_paid": 0,
+        "is_metro": false,
+        "sec_80c": 50000,
+        "sec_80ccd_1b": 25000,
+        "sec_80d_self": 15000,
+        "sec_80d_parents": 20000,
+        "is_self_senior": false,
+        "is_parents_senior": true,
+        "home_loan_interest": 200000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 0,
+        "new_total_tax": 28600,
+        "recommended": "old"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 0,
+        "new_total_tax": 0,
+        "recommended": "either"
+      }
+    },
+    {
+      "case_id": "TC_183",
+      "name": "generated_edge_case_143",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 960000,
+        "basic_salary": 432000,
+        "hra_received": 216000,
+        "rent_paid": 194400,
+        "is_metro": true,
+        "sec_80c": 150000,
+        "sec_80ccd_1b": 0,
+        "sec_80d_self": 25000,
+        "sec_80d_parents": 50000,
+        "is_self_senior": false,
+        "is_parents_senior": true,
+        "home_loan_interest": 200000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 0,
+        "new_total_tax": 40040,
+        "recommended": "old"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 0,
+        "new_total_tax": 0,
+        "recommended": "either"
+      }
+    },
+    {
+      "case_id": "TC_184",
+      "name": "generated_edge_case_144",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 1060000,
+        "basic_salary": 477000,
+        "hra_received": 238500,
+        "rent_paid": 214650,
+        "is_metro": true,
+        "sec_80c": 50000,
+        "sec_80ccd_1b": 25000,
+        "sec_80d_self": 15000,
+        "sec_80d_parents": 50000,
+        "is_self_senior": true,
+        "is_parents_senior": true,
+        "home_loan_interest": 120000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 30274,
+        "new_total_tax": 50440,
+        "recommended": "old"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 30274,
+        "new_total_tax": 0,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_185",
+      "name": "generated_edge_case_145",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 1160000,
+        "basic_salary": 522000,
+        "hra_received": 261000,
+        "rent_paid": 234900,
+        "is_metro": false,
+        "sec_80c": 150000,
+        "sec_80ccd_1b": 0,
+        "sec_80d_self": 25000,
+        "sec_80d_parents": 50000,
+        "is_self_senior": true,
+        "is_parents_senior": false,
+        "home_loan_interest": 250000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 18678,
+        "new_total_tax": 65260,
+        "recommended": "old"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 18678,
+        "new_total_tax": 0,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_186",
+      "name": "generated_edge_case_146",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 1285000,
+        "basic_salary": 0,
+        "hra_received": 0,
+        "rent_paid": 0,
+        "is_metro": true,
+        "sec_80c": 150000,
+        "sec_80ccd_1b": 25000,
+        "sec_80d_self": 0,
+        "sec_80d_parents": 0,
+        "is_self_senior": false,
+        "is_parents_senior": true,
+        "home_loan_interest": 120000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 104520,
+        "new_total_tax": 85280,
+        "recommended": "new"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 104520,
+        "new_total_tax": 10400,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_187",
+      "name": "generated_edge_case_147",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 1280001,
+        "basic_salary": 576000,
+        "hra_received": 288000,
+        "rent_paid": 144000,
+        "is_metro": true,
+        "sec_80c": 150000,
+        "sec_80ccd_1b": 0,
+        "sec_80d_self": 25000,
+        "sec_80d_parents": 50000,
+        "is_self_senior": true,
+        "is_parents_senior": false,
+        "home_loan_interest": 200000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 63669,
+        "new_total_tax": 84240,
+        "recommended": "old"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 63669,
+        "new_total_tax": 5201,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_188",
+      "name": "generated_edge_case_148",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 1360000,
+        "basic_salary": 612000,
+        "hra_received": 306000,
+        "rent_paid": 367200,
+        "is_metro": true,
+        "sec_80c": 50000,
+        "sec_80ccd_1b": 0,
+        "sec_80d_self": 25000,
+        "sec_80d_parents": 50000,
+        "is_self_senior": false,
+        "is_parents_senior": true,
+        "home_loan_interest": 0
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 91832,
+        "new_total_tax": 100880,
+        "recommended": "old"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 91832,
+        "new_total_tax": 75660,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_189",
+      "name": "generated_edge_case_149",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 1452500,
+        "basic_salary": 0,
+        "hra_received": 0,
+        "rent_paid": 0,
+        "is_metro": true,
+        "sec_80c": 180000,
+        "sec_80ccd_1b": 50000,
+        "sec_80d_self": 15000,
+        "sec_80d_parents": 50000,
+        "is_self_senior": false,
+        "is_parents_senior": false,
+        "home_loan_interest": 120000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 130260,
+        "new_total_tax": 120120,
+        "recommended": "new"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 130260,
+        "new_total_tax": 90090,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_190",
+      "name": "generated_edge_case_150",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 1600500,
+        "basic_salary": 0,
+        "hra_received": 0,
+        "rent_paid": 0,
+        "is_metro": true,
+        "sec_80c": 150000,
+        "sec_80ccd_1b": 50000,
+        "sec_80d_self": 25000,
+        "sec_80d_parents": 20000,
+        "is_self_senior": false,
+        "is_parents_senior": true,
+        "home_loan_interest": 250000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 149916,
+        "new_total_tax": 153556,
+        "recommended": "old"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 149916,
+        "new_total_tax": 113178,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_191",
+      "name": "generated_edge_case_151",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 1860000,
+        "basic_salary": 0,
+        "hra_received": 0,
+        "rent_paid": 0,
+        "is_metro": true,
+        "sec_80c": 50000,
+        "sec_80ccd_1b": 50000,
+        "sec_80d_self": 0,
+        "sec_80d_parents": 20000,
+        "is_self_senior": false,
+        "is_parents_senior": true,
+        "home_loan_interest": 200000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 269880,
+        "new_total_tax": 234520,
+        "recommended": "new"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 269880,
+        "new_total_tax": 163280,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_192",
+      "name": "generated_edge_case_152",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 2110000,
+        "basic_salary": 949500,
+        "hra_received": 474750,
+        "rent_paid": 75960,
+        "is_metro": false,
+        "sec_80c": 0,
+        "sec_80ccd_1b": 0,
+        "sec_80d_self": 15000,
+        "sec_80d_parents": 20000,
+        "is_self_senior": true,
+        "is_parents_senior": false,
+        "home_loan_interest": 250000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 374400,
+        "new_total_tax": 312520,
+        "recommended": "new"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 374400,
+        "new_total_tax": 217100,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_193",
+      "name": "generated_edge_case_153",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 2475000,
+        "basic_salary": 1113750,
+        "hra_received": 556875,
+        "rent_paid": 668250,
+        "is_metro": false,
+        "sec_80c": 0,
+        "sec_80ccd_1b": 25000,
+        "sec_80d_self": 0,
+        "sec_80d_parents": 20000,
+        "is_self_senior": true,
+        "is_parents_senior": true,
+        "home_loan_interest": 120000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 371124,
+        "new_total_tax": 426400,
+        "recommended": "old"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 371124,
+        "new_total_tax": 312000,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_194",
+      "name": "generated_edge_case_154",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 2802500,
+        "basic_salary": 1261125,
+        "hra_received": 630562,
+        "rent_paid": 567506,
+        "is_metro": true,
+        "sec_80c": 0,
+        "sec_80ccd_1b": 25000,
+        "sec_80d_self": 0,
+        "sec_80d_parents": 50000,
+        "is_self_senior": true,
+        "is_parents_senior": true,
+        "home_loan_interest": 120000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 465225,
+        "new_total_tax": 528580,
+        "recommended": "old"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 465225,
+        "new_total_tax": 414180,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_195",
+      "name": "generated_edge_case_155",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 3500001,
+        "basic_salary": 1575000,
+        "hra_received": 787500,
+        "rent_paid": 708750,
+        "is_metro": false,
+        "sec_80c": 50000,
+        "sec_80ccd_1b": 50000,
+        "sec_80d_self": 15000,
+        "sec_80d_parents": 20000,
+        "is_self_senior": true,
+        "is_parents_senior": false,
+        "home_loan_interest": 0
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 667290,
+        "new_total_tax": 746200,
+        "recommended": "old"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 667290,
+        "new_total_tax": 631800,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_196",
+      "name": "generated_edge_case_156",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 4500000,
+        "basic_salary": 0,
+        "hra_received": 0,
+        "rent_paid": 0,
+        "is_metro": true,
+        "sec_80c": 50000,
+        "sec_80ccd_1b": 50000,
+        "sec_80d_self": 25000,
+        "sec_80d_parents": 50000,
+        "is_self_senior": true,
+        "is_parents_senior": true,
+        "home_loan_interest": 0
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 1138800,
+        "new_total_tax": 1058200,
+        "recommended": "new"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 1138800,
+        "new_total_tax": 943800,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_197",
+      "name": "generated_edge_case_157",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 5090500,
+        "basic_salary": 2290725,
+        "hra_received": 1145362,
+        "rent_paid": 1030826,
+        "is_metro": true,
+        "sec_80c": 0,
+        "sec_80ccd_1b": 0,
+        "sec_80d_self": 15000,
+        "sec_80d_parents": 50000,
+        "is_self_senior": true,
+        "is_parents_senior": true,
+        "home_loan_interest": 0
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 1107209,
+        "new_total_tax": 1253720,
+        "recommended": "old"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 1107209,
+        "new_total_tax": 1139320,
+        "recommended": "old"
+      }
+    },
+    {
+      "case_id": "TC_198",
+      "name": "generated_edge_case_158",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 7500000,
+        "basic_salary": 0,
+        "hra_received": 0,
+        "rent_paid": 0,
+        "is_metro": true,
+        "sec_80c": 50000,
+        "sec_80ccd_1b": 50000,
+        "sec_80d_self": 0,
+        "sec_80d_parents": 20000,
+        "is_self_senior": false,
+        "is_parents_senior": false,
+        "home_loan_interest": 200000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 2232516,
+        "new_total_tax": 2193620,
+        "recommended": "new"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 2232516,
+        "new_total_tax": 2067780,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_199",
+      "name": "generated_edge_case_159",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 10100001,
+        "basic_salary": 0,
+        "hra_received": 0,
+        "rent_paid": 0,
+        "is_metro": true,
+        "sec_80c": 0,
+        "sec_80ccd_1b": 50000,
+        "sec_80d_self": 15000,
+        "sec_80d_parents": 0,
+        "is_self_senior": true,
+        "is_parents_senior": false,
+        "home_loan_interest": 250000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 3143712,
+        "new_total_tax": 3103361,
+        "recommended": "new"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 3143712,
+        "new_total_tax": 2977521,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_200",
+      "name": "generated_edge_case_160",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 15002500,
+        "basic_salary": 6751125,
+        "hra_received": 3375562,
+        "rent_paid": 4050675,
+        "is_metro": false,
+        "sec_80c": 150000,
+        "sec_80ccd_1b": 50000,
+        "sec_80d_self": 0,
+        "sec_80d_parents": 20000,
+        "is_self_senior": false,
+        "is_parents_senior": true,
+        "home_loan_interest": 120000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 4049794,
+        "new_total_tax": 4985227,
+        "recommended": "old"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 4049794,
+        "new_total_tax": 4853667,
+        "recommended": "old"
+      }
+    },
+    {
+      "case_id": "TC_201",
+      "name": "generated_edge_case_161",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 25000000,
+        "basic_salary": 0,
+        "hra_received": 0,
+        "rent_paid": 0,
+        "is_metro": true,
+        "sec_80c": 0,
+        "sec_80ccd_1b": 25000,
+        "sec_80d_self": 25000,
+        "sec_80d_parents": 20000,
+        "is_self_senior": true,
+        "is_parents_senior": false,
+        "home_loan_interest": 250000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 9381450,
+        "new_total_tax": 9317750,
+        "recommended": "new"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 9381450,
+        "new_total_tax": 9174750,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_202",
+      "name": "generated_edge_case_162",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 55002500,
+        "basic_salary": 24751125,
+        "hra_received": 12375562,
+        "rent_paid": 6187781,
+        "is_metro": true,
+        "sec_80c": 180000,
+        "sec_80ccd_1b": 0,
+        "sec_80d_self": 15000,
+        "sec_80d_parents": 0,
+        "is_self_senior": false,
+        "is_parents_senior": false,
+        "home_loan_interest": 0
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 20374075,
+        "new_total_tax": 21018725,
+        "recommended": "old"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 20374075,
+        "new_total_tax": 20875725,
+        "recommended": "old"
+      }
+    },
+    {
+      "case_id": "TC_203",
+      "name": "generated_edge_case_163",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 480500,
+        "basic_salary": 0,
+        "hra_received": 0,
+        "rent_paid": 0,
+        "is_metro": false,
+        "sec_80c": 180000,
+        "sec_80ccd_1b": 25000,
+        "sec_80d_self": 0,
+        "sec_80d_parents": 50000,
+        "is_self_senior": false,
+        "is_parents_senior": true,
+        "home_loan_interest": 200000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 0,
+        "new_total_tax": 0,
+        "recommended": "either"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 0,
+        "new_total_tax": 0,
+        "recommended": "either"
+      }
+    },
+    {
+      "case_id": "TC_204",
+      "name": "generated_edge_case_164",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 520000,
+        "basic_salary": 0,
+        "hra_received": 0,
+        "rent_paid": 0,
+        "is_metro": false,
+        "sec_80c": 0,
+        "sec_80ccd_1b": 25000,
+        "sec_80d_self": 15000,
+        "sec_80d_parents": 20000,
+        "is_self_senior": true,
+        "is_parents_senior": true,
+        "home_loan_interest": 250000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 0,
+        "new_total_tax": 0,
+        "recommended": "either"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 0,
+        "new_total_tax": 0,
+        "recommended": "either"
+      }
+    },
+    {
+      "case_id": "TC_205",
+      "name": "generated_edge_case_165",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 551000,
+        "basic_salary": 247950,
+        "hra_received": 123975,
+        "rent_paid": 148770,
+        "is_metro": false,
+        "sec_80c": 150000,
+        "sec_80ccd_1b": 50000,
+        "sec_80d_self": 15000,
+        "sec_80d_parents": 0,
+        "is_self_senior": true,
+        "is_parents_senior": true,
+        "home_loan_interest": 0
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 0,
+        "new_total_tax": 0,
+        "recommended": "either"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 0,
+        "new_total_tax": 0,
+        "recommended": "either"
+      }
+    },
+    {
+      "case_id": "TC_206",
+      "name": "generated_edge_case_166",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 652500,
+        "basic_salary": 293625,
+        "hra_received": 146812,
+        "rent_paid": 132131,
+        "is_metro": false,
+        "sec_80c": 0,
+        "sec_80ccd_1b": 0,
+        "sec_80d_self": 15000,
+        "sec_80d_parents": 50000,
+        "is_self_senior": false,
+        "is_parents_senior": true,
+        "home_loan_interest": 250000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 0,
+        "new_total_tax": 0,
+        "recommended": "either"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 0,
+        "new_total_tax": 0,
+        "recommended": "either"
+      }
+    },
+    {
+      "case_id": "TC_207",
+      "name": "generated_edge_case_167",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 785200,
+        "basic_salary": 0,
+        "hra_received": 0,
+        "rent_paid": 0,
+        "is_metro": true,
+        "sec_80c": 180000,
+        "sec_80ccd_1b": 25000,
+        "sec_80d_self": 15000,
+        "sec_80d_parents": 0,
+        "is_self_senior": true,
+        "is_parents_senior": true,
+        "home_loan_interest": 250000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 0,
+        "new_total_tax": 10608,
+        "recommended": "old"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 0,
+        "new_total_tax": 0,
+        "recommended": "either"
+      }
+    },
+    {
+      "case_id": "TC_208",
+      "name": "generated_edge_case_168",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 790500,
+        "basic_salary": 355725,
+        "hra_received": 177862,
+        "rent_paid": 28458,
+        "is_metro": false,
+        "sec_80c": 150000,
+        "sec_80ccd_1b": 50000,
+        "sec_80d_self": 25000,
+        "sec_80d_parents": 50000,
+        "is_self_senior": false,
+        "is_parents_senior": false,
+        "home_loan_interest": 120000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 0,
+        "new_total_tax": 16120,
+        "recommended": "old"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 0,
+        "new_total_tax": 0,
+        "recommended": "either"
+      }
+    },
+    {
+      "case_id": "TC_209",
+      "name": "generated_edge_case_169",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 860000,
+        "basic_salary": 0,
+        "hra_received": 0,
+        "rent_paid": 0,
+        "is_metro": true,
+        "sec_80c": 50000,
+        "sec_80ccd_1b": 0,
+        "sec_80d_self": 0,
+        "sec_80d_parents": 50000,
+        "is_self_senior": false,
+        "is_parents_senior": true,
+        "home_loan_interest": 250000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 15080,
+        "new_total_tax": 29640,
+        "recommended": "old"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 15080,
+        "new_total_tax": 0,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_210",
+      "name": "generated_edge_case_170",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 960000,
+        "basic_salary": 432000,
+        "hra_received": 216000,
+        "rent_paid": 108000,
+        "is_metro": false,
+        "sec_80c": 150000,
+        "sec_80ccd_1b": 25000,
+        "sec_80d_self": 15000,
+        "sec_80d_parents": 0,
+        "is_self_senior": true,
+        "is_parents_senior": false,
+        "home_loan_interest": 200000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 0,
+        "new_total_tax": 40040,
+        "recommended": "old"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 0,
+        "new_total_tax": 0,
+        "recommended": "either"
+      }
+    },
+    {
+      "case_id": "TC_211",
+      "name": "generated_edge_case_171",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 1052500,
+        "basic_salary": 0,
+        "hra_received": 0,
+        "rent_paid": 0,
+        "is_metro": false,
+        "sec_80c": 50000,
+        "sec_80ccd_1b": 0,
+        "sec_80d_self": 0,
+        "sec_80d_parents": 50000,
+        "is_self_senior": false,
+        "is_parents_senior": true,
+        "home_loan_interest": 250000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 55120,
+        "new_total_tax": 49660,
+        "recommended": "new"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 55120,
+        "new_total_tax": 0,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_212",
+      "name": "generated_edge_case_172",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 1160000,
+        "basic_salary": 522000,
+        "hra_received": 261000,
+        "rent_paid": 234900,
+        "is_metro": false,
+        "sec_80c": 180000,
+        "sec_80ccd_1b": 0,
+        "sec_80d_self": 25000,
+        "sec_80d_parents": 20000,
+        "is_self_senior": true,
+        "is_parents_senior": true,
+        "home_loan_interest": 120000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 36358,
+        "new_total_tax": 65260,
+        "recommended": "old"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 36358,
+        "new_total_tax": 0,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_213",
+      "name": "generated_edge_case_173",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 1275000,
+        "basic_salary": 573750,
+        "hra_received": 286875,
+        "rent_paid": 45900,
+        "is_metro": false,
+        "sec_80c": 50000,
+        "sec_80ccd_1b": 50000,
+        "sec_80d_self": 15000,
+        "sec_80d_parents": 0,
+        "is_self_senior": true,
+        "is_parents_senior": true,
+        "home_loan_interest": 200000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 98280,
+        "new_total_tax": 83200,
+        "recommended": "new"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 98280,
+        "new_total_tax": 0,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_214",
+      "name": "generated_edge_case_174",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 1280000,
+        "basic_salary": 0,
+        "hra_received": 0,
+        "rent_paid": 0,
+        "is_metro": false,
+        "sec_80c": 50000,
+        "sec_80ccd_1b": 50000,
+        "sec_80d_self": 25000,
+        "sec_80d_parents": 50000,
+        "is_self_senior": true,
+        "is_parents_senior": false,
+        "home_loan_interest": 200000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 92040,
+        "new_total_tax": 84240,
+        "recommended": "new"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 92040,
+        "new_total_tax": 5200,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_215",
+      "name": "generated_edge_case_175",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 1360000,
+        "basic_salary": 612000,
+        "hra_received": 306000,
+        "rent_paid": 48960,
+        "is_metro": true,
+        "sec_80c": 50000,
+        "sec_80ccd_1b": 0,
+        "sec_80d_self": 15000,
+        "sec_80d_parents": 0,
+        "is_self_senior": false,
+        "is_parents_senior": true,
+        "home_loan_interest": 250000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 131040,
+        "new_total_tax": 100880,
+        "recommended": "new"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 131040,
+        "new_total_tax": 75660,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_216",
+      "name": "generated_edge_case_176",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 1460000,
+        "basic_salary": 657000,
+        "hra_received": 328500,
+        "rent_paid": 52560,
+        "is_metro": true,
+        "sec_80c": 150000,
+        "sec_80ccd_1b": 25000,
+        "sec_80d_self": 25000,
+        "sec_80d_parents": 50000,
+        "is_self_senior": false,
+        "is_parents_senior": true,
+        "home_loan_interest": 250000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 108680,
+        "new_total_tax": 121680,
+        "recommended": "old"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 108680,
+        "new_total_tax": 91260,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_217",
+      "name": "generated_edge_case_177",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 1610000,
+        "basic_salary": 724500,
+        "hra_received": 362250,
+        "rent_paid": 181125,
+        "is_metro": false,
+        "sec_80c": 0,
+        "sec_80ccd_1b": 25000,
+        "sec_80d_self": 15000,
+        "sec_80d_parents": 50000,
+        "is_self_senior": true,
+        "is_parents_senior": true,
+        "home_loan_interest": 120000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 192293,
+        "new_total_tax": 156520,
+        "recommended": "new"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 192293,
+        "new_total_tax": 114660,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_218",
+      "name": "generated_edge_case_178",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 1860000,
+        "basic_salary": 837000,
+        "hra_received": 418500,
+        "rent_paid": 209250,
+        "is_metro": false,
+        "sec_80c": 0,
+        "sec_80ccd_1b": 0,
+        "sec_80d_self": 25000,
+        "sec_80d_parents": 0,
+        "is_self_senior": false,
+        "is_parents_senior": false,
+        "home_loan_interest": 120000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 285308,
+        "new_total_tax": 234520,
+        "recommended": "new"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 285308,
+        "new_total_tax": 163280,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_219",
+      "name": "generated_edge_case_179",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 2100500,
+        "basic_salary": 945225,
+        "hra_received": 472612,
+        "rent_paid": 425351,
+        "is_metro": false,
+        "sec_80c": 0,
+        "sec_80ccd_1b": 25000,
+        "sec_80d_self": 0,
+        "sec_80d_parents": 50000,
+        "is_self_senior": true,
+        "is_parents_senior": true,
+        "home_loan_interest": 120000
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 280698,
+        "new_total_tax": 309556,
+        "recommended": "old"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 280698,
+        "new_total_tax": 214630,
+        "recommended": "new"
+      }
+    },
+    {
+      "case_id": "TC_220",
+      "name": "generated_edge_case_180",
+      "verified_against_official_portal": false,
+      "input": {
+        "gross_salary": 2475500,
+        "basic_salary": 1113975,
+        "hra_received": 556987,
+        "rent_paid": 278493,
+        "is_metro": true,
+        "sec_80c": 50000,
+        "sec_80ccd_1b": 50000,
+        "sec_80d_self": 25000,
+        "sec_80d_parents": 50000,
+        "is_self_senior": true,
+        "is_parents_senior": true,
+        "home_loan_interest": 0
+      },
+      "expected_fy_2024_25": {
+        "old_total_tax": 455022,
+        "new_total_tax": 426556,
+        "recommended": "new"
+      },
+      "expected_fy_2025_26": {
+        "old_total_tax": 455022,
+        "new_total_tax": 312156,
+        "recommended": "new"
+      }
+    }
+  ],
+  "plain_language_prompts": [
+    {
+      "prompt_id": "PL_01",
+      "expected_status": "complete",
+      "text": "I am a salaried employee in Pune earning Rs. 12,00,000 annually with no investments or rent."
+    },
+    {
+      "prompt_id": "PL_02",
+      "expected_status": "complete",
+      "text": "Meri annual gross salary 15 lakh hai, 80C mein 1.5 lakh aur NPS mein 50 hazar invest kiya hai. Main Noida mein rehta hoon, koi rent nahi deta."
+    },
+    {
+      "prompt_id": "PL_03",
+      "expected_status": "complete",
+      "text": "Gross salary 18,00,000 in Mumbai. Basic is 9,00,000, HRA received 4,50,000, rent paid 35,000 per month. 80C is 1.5L."
+    },
+    {
+      "prompt_id": "PL_04",
+      "expected_status": "complete",
+      "text": "I earn 7.75 lakh per annum. No deductions at all. Which regime is better for me?"
+    },
+    {
+      "prompt_id": "PL_05",
+      "expected_status": "complete",
+      "text": "Bhai meri CTC 12.75 lakh hai FY 2025-26 ke liye, koi deduction nahi hai, kitna tax lagega?"
+    },
+    {
+      "prompt_id": "PL_06",
+      "expected_status": "complete",
+      "text": "Salary 22 lakhs in Delhi. Basic 10 lakhs, HRA 4 lakhs, monthly rent 40k. Home loan interest 2 lakhs and 80C 1.5 lakhs."
+    },
+    {
+      "prompt_id": "PL_07",
+      "expected_status": "complete",
+      "text": "I am 32 years old earning 9.5 LPA in Bangalore. I pay 18,000 health insurance for myself and 45,000 for my senior citizen parents."
+    },
+    {
+      "prompt_id": "PL_08",
+      "expected_status": "complete",
+      "text": "Meri salary 5.5 lakh saal ki hai, koi savings nahi hai. Old vs New batao."
+    },
+    {
+      "prompt_id": "PL_09",
+      "expected_status": "complete",
+      "text": "Annual package 52 lakhs, no deductions, living in Hyderabad."
+    },
+    {
+      "prompt_id": "PL_10",
+      "expected_status": "complete",
+      "text": "Gross salary 10,50,000. PPF 1,00,000, ELSS 50,000, NPS 50,000. Own house with 1,80,000 home loan interest."
+    },
+    {
+      "prompt_id": "PL_11",
+      "expected_status": "complete",
+      "text": "Kolkata mein rehta hoon, salary 16L hai, basic 8L, HRA 3.2L, rent 25k mahina deta hoon."
+    },
+    {
+      "prompt_id": "PL_12",
+      "expected_status": "complete",
+      "text": "Senior citizen aged 62 still salaried, earning 14 lakhs, paying 48,000 for self medical insurance."
+    },
+    {
+      "prompt_id": "PL_13",
+      "expected_status": "complete",
+      "text": "Meri income 7,80,000 hai, zero deductions. Marginal relief milega kya?"
+    },
+    {
+      "prompt_id": "PL_14",
+      "expected_status": "complete",
+      "text": "Earn 25L in Chennai. Basic 12L, HRA 6L, rent 45k/month, 80C full 1.5L, NPS 50k, self medical 25k."
+    },
+    {
+      "prompt_id": "PL_15",
+      "expected_status": "complete",
+      "text": "Salary 6,00,000 per year, 80C is 1,00,000, no rent."
+    },
+    {
+      "prompt_id": "PL_16",
+      "expected_status": "complete",
+      "text": "I make 1.05 crore a year in Gurgaon, no deductions."
+    },
+    {
+      "prompt_id": "PL_17",
+      "expected_status": "complete",
+      "text": "Meri salary 8.5 lakh hai, home loan ka interest 2 lakh bharta hoon aur 80C mein 1.5 lakh hai."
+    },
+    {
+      "prompt_id": "PL_18",
+      "expected_status": "complete",
+      "text": "FY 2025-26 ke liye meri salary 13 lakh hai, koi deduction nahi hai."
+    },
+    {
+      "prompt_id": "PL_19",
+      "expected_status": "complete",
+      "text": "Earn 11,00,000 in Jaipur. Basic 5,00,000, HRA 2,00,000, rent 15,000 monthly."
+    },
+    {
+      "prompt_id": "PL_20",
+      "expected_status": "complete",
+      "text": "Salary 4,80,000 annually, fresher in Lucknow, no investments."
+    },
+    {
+      "prompt_id": "PL_21",
+      "expected_status": "complete",
+      "text": "Gross salary 30 lakhs, 80C 1.5L, 80CCD(1B) 50k, self medical 20k (age 35), parents medical 50k (father is 68)."
+    },
+    {
+      "prompt_id": "PL_22",
+      "expected_status": "complete",
+      "text": "Meri salary 19 lakh hai, basic 8 lakh, HRA 3 lakh, lekin main apne parents ke ghar rehta hoon aur rent 0 hai."
+    },
+    {
+      "prompt_id": "PL_23",
+      "expected_status": "complete",
+      "text": "Annual salary 6.2 crore in Mumbai, no deductions."
+    },
+    {
+      "prompt_id": "PL_24",
+      "expected_status": "complete",
+      "text": "Earn 14.5 LPA, 80C 1.5L, home loan interest 1.5L, no HRA."
+    },
+    {
+      "prompt_id": "PL_25",
+      "expected_status": "complete",
+      "text": "Salary 9,00,000 in Ahmedabad, basic 4,50,000, HRA 1,80,000, rent 12,000 per month, 80C 1,20,000."
+    },
+    {
+      "prompt_id": "PL_26",
+      "expected_status": "needs_clarification",
+      "text": "I pay 25,000 rent every month and want to know my tax."
+    },
+    {
+      "prompt_id": "PL_27",
+      "expected_status": "needs_clarification",
+      "text": "Meri salary 14 lakh hai aur main Mumbai mein 30,000 rent deta hoon."
+    },
+    {
+      "prompt_id": "PL_28",
+      "expected_status": "needs_clarification",
+      "text": "Salary 16 lakhs, basic 8 lakhs, rent 22,000 per month in Delhi. Calculate HRA and tax."
+    },
+    {
+      "prompt_id": "PL_29",
+      "expected_status": "needs_clarification",
+      "text": "I earn 12 lakhs and pay 20,000 monthly rent, HRA is 2.4 lakhs. Which regime should I pick?"
+    },
+    {
+      "prompt_id": "PL_30",
+      "expected_status": "needs_clarification",
+      "text": "Mera tax calculate kar do, main 80C mein 1.5 lakh bachata hoon."
+    },
+    {
+      "prompt_id": "PL_31",
+      "expected_status": "needs_clarification",
+      "text": "Salary 15L, I paid 45,000 medical insurance for my parents. Tell me my tax."
+    },
+    {
+      "prompt_id": "PL_32",
+      "expected_status": "needs_clarification",
+      "text": "I earn 11 LPA and pay 40,000 health insurance for myself."
+    },
+    {
+      "prompt_id": "PL_33",
+      "expected_status": "needs_clarification",
+      "text": "Bhai HRA exemption kitna milega agar rent 18k hai?"
+    },
+    {
+      "prompt_id": "PL_34",
+      "expected_status": "needs_clarification",
+      "text": "Gross salary 20L, basic 10L, HRA 4L, rent 35k/month. No city mentioned."
+    },
+    {
+      "prompt_id": "PL_35",
+      "expected_status": "needs_clarification",
+      "text": "Meri monthly income achhi hai aur main home loan bharta hoon, tax batao."
+    },
+    {
+      "prompt_id": "PL_36",
+      "expected_status": "needs_clarification",
+      "text": "Salary 13.5 lakh, rent 2.5 lakh yearly in Bangalore, basic salary nahi pata."
+    },
+    {
+      "prompt_id": "PL_37",
+      "expected_status": "needs_clarification",
+      "text": "I have 1.5L in PPF and 2L home loan interest. How much tax will I save?"
+    },
+    {
+      "prompt_id": "PL_38",
+      "expected_status": "needs_clarification",
+      "text": "Earn 17 lakhs in Pune, claiming HRA of 3 lakhs on 25k monthly rent."
+    },
+    {
+      "prompt_id": "PL_39",
+      "expected_status": "needs_clarification",
+      "text": "Parents ka 50,000 insurance aur mera 25,000 insurance hai, salary 14L."
+    },
+    {
+      "prompt_id": "PL_40",
+      "expected_status": "needs_clarification",
+      "text": "Main IT engineer hoon, mujhe old ya new regime lena chahiye?"
+    },
+    {
+      "prompt_id": "PL_41",
+      "expected_status": "needs_clarification",
+      "text": "My gross annual salary is 10 lakhs and my basic salary is 12 lakhs."
+    },
+    {
+      "prompt_id": "PL_42",
+      "expected_status": "needs_clarification",
+      "text": "Meri total salary 8 lakh hai aur mujhe 9 lakh HRA milta hai."
+    },
+    {
+      "prompt_id": "PL_43",
+      "expected_status": "needs_clarification",
+      "text": "I earn 12 lakh per year, no actually my gross salary is 18 lakh, calculate for both at once."
+    },
+    {
+      "prompt_id": "PL_44",
+      "expected_status": "needs_clarification",
+      "text": "Gross salary 15L, basic 16L, HRA 5L, rent 30k/month in Mumbai."
+    },
+    {
+      "prompt_id": "PL_45",
+      "expected_status": "needs_clarification",
+      "text": "Meri annual salary 6 lakh hai aur har mahine 1 lakh basic salary milti hai."
+    },
+    {
+      "prompt_id": "PL_46",
+      "expected_status": "needs_clarification",
+      "text": "Salary is 0 rupees but I want to claim 2 lakh home loan interest deduction on my salary."
+    },
+    {
+      "prompt_id": "PL_47",
+      "expected_status": "needs_clarification",
+      "text": "I earn 14L annually, basic is 7L, and my HRA alone is 15L."
+    },
+    {
+      "prompt_id": "PL_48",
+      "expected_status": "needs_clarification",
+      "text": "My yearly package is 9,00,000 and my basic pay is 9,50,000."
+    },
+    {
+      "prompt_id": "PL_49",
+      "expected_status": "needs_clarification",
+      "text": "Meri salary 11 lakh hai, nahi 5 lakh hai, jo marzi ho le lo."
+    },
+    {
+      "prompt_id": "PL_50",
+      "expected_status": "needs_clarification",
+      "text": "Gross salary 20 lakhs, basic salary 25 lakhs, living in Delhi with 40k rent."
+    }
+  ]
+}

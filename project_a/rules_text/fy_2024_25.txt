@@ -1,0 +1,52 @@
+OFFICIAL INCOME TAX RULES FOR SALARIED INDIVIDUALS - FY 2024-25 (AY 2025-26)
+Source: Income Tax Act, 1961 as amended by Finance (No. 2) Act, 2024
+
+1. STANDARD DEDUCTION [Section 16(ia)]:
+- Old Tax Regime: Rs. 50,000 or salary amount, whichever is lower.
+- New Tax Regime [Section 115BAC(1A)]: Rs. 75,000 or salary amount, whichever is lower.
+
+2. DEDUCTIONS ALLOWED ONLY UNDER OLD REGIME (NOT ALLOWED IN NEW REGIME):
+- House Rent Allowance (HRA) Exemption [Section 10(13A) & Rule 2A]: Minimum of:
+  (a) Actual HRA received
+  (b) Rent paid minus 10% of Basic Salary
+  (c) 50% of Basic Salary (if residing in Mumbai, Delhi, Kolkata, or Chennai) OR 40% of Basic Salary (all other cities).
+  (If rent paid <= 10% of Basic Salary, HRA exemption is 0.)
+- Section 80C (EPF, PPF, ELSS, LIC, tuition fees, home loan principal): Maximum Rs. 1,50,000.
+- Section 80CCD(1B) (Additional NPS contribution): Maximum Rs. 50,000.
+- Section 80D (Medical Insurance Premium):
+  - Self, spouse & dependent children: Up to Rs. 25,000 (Rs. 50,000 if individual is a senior citizen aged 60+).
+  - Parents: Up to Rs. 25,000 (Rs. 50,000 if either parent is a senior citizen aged 60+).
+  - Maximum combined limit: Rs. 1,00,000.
+- Section 24(b) (Interest on home loan for self-occupied property): Maximum Rs. 2,00,000.
+
+3. INCOME TAX SLABS (INDIVIDUALS BELOW 60 YEARS):
+A. Old Tax Regime:
+- Up to Rs. 2,50,000: Nil
+- Rs. 2,50,001 to Rs. 5,00,000: 5%
+- Rs. 5,00,001 to Rs. 10,00,000: 20%
+- Above Rs. 10,00,000: 30%
+
+B. New Tax Regime [Section 115BAC(1A) - Default]:
+- Up to Rs. 3,00,000: Nil
+- Rs. 3,00,001 to Rs. 7,00,000: 5%
+- Rs. 7,00,001 to Rs. 10,00,000: 10%
+- Rs. 10,00,001 to Rs. 12,00,000: 15%
+- Rs. 12,00,001 to Rs. 15,00,000: 20%
+- Above Rs. 15,00,000: 30%
+
+4. REBATE UNDER SECTION 87A & MARGINAL RELIEF:
+- Old Tax Regime: If Net Taxable Income <= Rs. 5,00,000, 100% of income tax up to Rs. 12,500 is rebated. No marginal relief applies above Rs. 5,00,000.
+- New Tax Regime:
+  - If Net Taxable Income <= Rs. 7,00,000, 100% of income tax up to Rs. 25,000 is rebated.
+  - Marginal Relief under Section 87A: If Net Taxable Income exceeds Rs. 7,00,000, the tax payable (before cess) shall not exceed the amount by which Net Taxable Income exceeds Rs. 7,00,000.
+
+5. SURCHARGE & SURCHARGE MARGINAL RELIEF:
+- Net Taxable Income > Rs. 50,00,000 and <= Rs. 1,00,00,000: 10% of income tax.
+- Net Taxable Income > Rs. 1,00,00,000 and <= Rs. 2,00,00,000: 15% of income tax.
+- Net Taxable Income > Rs. 2,00,00,000 and <= Rs. 5,00,00,000: 25% of income tax.
+- Net Taxable Income > Rs. 5,00,00,000: 37% under Old Regime; capped at 25% under New Regime.
+- Marginal Relief on Surcharge: At each threshold (Rs. 50L, Rs. 1Cr, Rs. 2Cr, Rs. 5Cr), total (Income Tax + Surcharge) cannot exceed (Tax + Surcharge on threshold amount) + (Net Taxable Income - Threshold).
+
+6. HEALTH AND EDUCATION CESS:
+- 4% on (Income Tax after Section 87A rebate + Surcharge).
+- Final tax liability is rounded to the nearest multiple of Rs. 10 under Section 288B (or exact rupee per component breakdown).
